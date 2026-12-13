@@ -13,15 +13,25 @@ def test_report_summary_contains_full_record_context() -> None:
     summary = run(AnalysisConfig(), update_project_readme=False)
 
     assert summary["monitor_mode"] == "monthly_rolling_12_month"
-    assert summary["current_window"]["period_label"] == "Sep 2025 to Aug 2026"
-    assert summary["current_window"]["mean_temperature_c"] == pytest.approx(10.6523287671)
-    assert summary["current_window"]["rank_warmest"] == 3
-    assert summary["current_window"]["window_count"] == 1701
+    from source_data import load_source
+    from calendar import monthrange
+    monthly = load_source().monthly
+    latest = monthly.tail(12)
+    expected = sum(row.mean_temperature_c * monthrange(row.year, row.month)[1]
+                   for row in latest.itertuples()) / sum(latest["days"])
+    current = summary["current_window"]
+    assert current["end_month"] == latest.iloc[-1]["date"].strftime("%Y-%m-%d")
+    assert current["mean_temperature_c"] == pytest.approx(expected)
+    assert current["window_count"] == len(monthly) - 11
+    assert 1 <= current["rank_warmest"] <= current["window_count"]
     assert summary["archived_august_to_july_report"]["rank_among_august_to_july_periods"] == 1
 
     warmest = summary["top_rolling_12_month_windows"]
     assert len(warmest) == 10
-    assert warmest[2]["period_label"] == "Sep 2025 to Aug 2026"
+    assert [w["mean_temperature_c"] for w in warmest] == sorted(
+        (w["mean_temperature_c"] for w in warmest), reverse=True)
+    if current["rank_warmest"] <= 10:
+        assert warmest[current["rank_warmest"] - 1]["period_label"] == current["period_label"]
 
 
 def test_public_report_is_self_contained() -> None:
@@ -50,7 +60,10 @@ def test_readme_has_machine_managed_chart_preview_markers() -> None:
     assert "<!-- END LINE CHART PREVIEWS -->" in report
 
 
-def test_snapshot_captures_current_live_outputs() -> None:
+def test_snapshot_captures_current_live_outputs(tmp_path, monkeypatch) -> None:
+    import snapshot_run as snapshot_module
+    monkeypatch.setattr(snapshot_module, "RUNS_DIR", tmp_path)
+    monkeypatch.setattr(snapshot_module, "INDEX_PATH", tmp_path / "index.json")
     from snapshot_run import latest_run_matches_live, snapshot_run
 
     snapshot_run(refreshed_at="2099-01-01T00:00:00Z")

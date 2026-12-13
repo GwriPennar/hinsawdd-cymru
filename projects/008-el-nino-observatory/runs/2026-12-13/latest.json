@@ -1,0 +1,2375 @@
+{
+  "schema_version": 1,
+  "as_of": "2026-12-13T17:30:22.084563+00:00",
+  "season_year": 2026,
+  "son_oni": 2.73,
+  "days": [
+    "2026-12-14",
+    "2026-12-15",
+    "2026-12-16",
+    "2026-12-17",
+    "2026-12-18",
+    "2026-12-19",
+    "2026-12-20"
+  ],
+  "sources": [
+    {
+      "url": "https://www.cpc.ncep.noaa.gov/data/indices/oni.ascii.txt",
+      "retrieved_utc": "2026-12-13T17:30:26.590710+00:00",
+      "sha256": "437ecb9a1775e8954a4cb88abbf52d6f436077b0e3799c637228d364768c14e8",
+      "bytes": 23075
+    },
+    {
+      "url": "https://www.metoffice.gov.uk/pub/data/weather/uk/climate/datasets/Tmean/date/Wales.txt",
+      "retrieved_utc": "2026-12-13T17:30:30.557498+00:00",
+      "sha256": "2d134ad7be1ee4bab8230998e9bbfdfe1a5cbc8260fc312ee26401fb5a583a8b",
+      "bytes": 18833,
+      "source_last_updated": "01-Dec-2026 12:20",
+      "latest_month": "2026-11"
+    },
+    {
+      "url": "https://www.metoffice.gov.uk/pub/data/weather/uk/climate/datasets/Rainfall/date/Wales.txt",
+      "retrieved_utc": "2026-12-13T17:30:34.778651+00:00",
+      "sha256": "62c0cc1a4ccad4a0c2aad0dd5213f0b73b4b4b54cba4a414dbe078ba37152316",
+      "bytes": 25031,
+      "source_last_updated": "01-Dec-2026 12:20",
+      "latest_month": "2026-11"
+    },
+    {
+      "url": "https://www.metoffice.gov.uk/pub/data/weather/uk/climate/datasets/Tmean/date/UK.txt",
+      "retrieved_utc": "2026-12-13T17:30:38.125857+00:00",
+      "sha256": "45a177205a51b9289d4b70440dd1b3ada0271786e166dc7702c82553d8626fd7",
+      "bytes": 18830,
+      "source_last_updated": "01-Dec-2026 12:20",
+      "latest_month": "2026-11"
+    },
+    {
+      "url": "https://www.metoffice.gov.uk/pub/data/weather/uk/climate/datasets/Rainfall/date/UK.txt",
+      "retrieved_utc": "2026-12-13T17:30:42.349800+00:00",
+      "sha256": "6ce53ccf96fad192a9d910a878f7fabb5091f745ca6167939ce050122ea948ef",
+      "bytes": 25028,
+      "source_last_updated": "01-Dec-2026 12:20",
+      "latest_month": "2026-11"
+    }
+  ],
+  "seasonal": [
+    {
+      "region": "Wales",
+      "variable": "temperature",
+      "period": "DJF",
+      "model": {
+        "status": "experimental; no demonstrated skill over climatology",
+        "normal": 4.806255596255596,
+        "estimate": 5.405144337144337,
+        "adjustment": 0.5988887408887409,
+        "analogue_years": [
+          1965,
+          1972,
+          1982,
+          1997,
+          2015,
+          2023
+        ],
+        "analogue_anomalies": [
+          0.48183109483109465,
+          0.9239320309320309,
+          0.20850590150590165,
+          1.700275946275947,
+          1.9381762311762314,
+          1.335054945054944
+        ],
+        "hindcast_years": [
+          2015,
+          2023
+        ],
+        "baseline_mae": 1.6366155881155877,
+        "model_mae": 1.1898381404603622,
+        "skill_gate": false
+      }
+    },
+    {
+      "region": "Wales",
+      "variable": "temperature",
+      "period": "JFM",
+      "model": {
+        "status": "experimental; no demonstrated skill over climatology",
+        "normal": 5.160856735856735,
+        "estimate": 5.620229992229992,
+        "adjustment": 0.45937325637325643,
+        "analogue_years": [
+          1965,
+          1972,
+          1982,
+          1997,
+          2015,
+          2023
+        ],
+        "analogue_anomalies": [
+          0.5740866910866909,
+          0.5586316646316649,
+          0.5794208384208384,
+          2.1356007326007322,
+          0.19403825803825914,
+          1.0113276353276355
+        ],
+        "hindcast_years": [
+          2015,
+          2023
+        ],
+        "baseline_mae": 0.6026829466829473,
+        "model_mae": 0.42031910866910815,
+        "skill_gate": false
+      }
+    },
+    {
+      "region": "Wales",
+      "variable": "temperature",
+      "period": "MAM",
+      "model": {
+        "status": "experimental; no demonstrated skill over climatology",
+        "normal": 8.534202898550724,
+        "estimate": 8.63477931488801,
+        "adjustment": 0.10057641633728592,
+        "analogue_years": [
+          1965,
+          1972,
+          1982,
+          1997,
+          2015,
+          2023
+        ],
+        "analogue_anomalies": [
+          -0.3130072463768112,
+          -0.368514492753623,
+          -0.5280797101449286,
+          1.3828260869565216,
+          -0.16855072463768028,
+          1.1016666666666666
+        ],
+        "hindcast_years": [
+          2015,
+          2023
+        ],
+        "baseline_mae": 0.6351086956521734,
+        "model_mae": 0.6444985909822861,
+        "skill_gate": false
+      }
+    },
+    {
+      "region": "Wales",
+      "variable": "precipitation",
+      "period": "DJF",
+      "model": {
+        "status": "experimental; no demonstrated skill over climatology",
+        "normal": 461.51,
+        "estimate": 523.5378787878788,
+        "adjustment": 62.02787878787881,
+        "analogue_years": [
+          1965,
+          1972,
+          1982,
+          1997,
+          2015,
+          2023
+        ],
+        "analogue_anomalies": [
+          192.84000000000003,
+          -29.616666666666617,
+          68.20333333333338,
+          -13.136666666666656,
+          278.52666666666676,
+          185.49000000000007
+        ],
+        "hindcast_years": [
+          2015,
+          2023
+        ],
+        "baseline_mae": 232.0083333333334,
+        "model_mae": 195.04027777777785,
+        "skill_gate": false
+      }
+    },
+    {
+      "region": "Wales",
+      "variable": "precipitation",
+      "period": "JFM",
+      "model": {
+        "status": "experimental; no demonstrated skill over climatology",
+        "normal": 384.0133333333333,
+        "estimate": 406.4330303030303,
+        "adjustment": 22.41969696969697,
+        "analogue_years": [
+          1965,
+          1972,
+          1982,
+          1997,
+          2015,
+          2023
+        ],
+        "analogue_anomalies": [
+          4.783333333333303,
+          -117.50999999999999,
+          32.27333333333337,
+          54.53666666666663,
+          116.82000000000005,
+          155.7133333333333
+        ],
+        "hindcast_years": [
+          2015,
+          2023
+        ],
+        "baseline_mae": 136.26666666666668,
+        "model_mae": 133.16131481481483,
+        "skill_gate": false
+      }
+    },
+    {
+      "region": "Wales",
+      "variable": "precipitation",
+      "period": "MAM",
+      "model": {
+        "status": "experimental; no demonstrated skill over climatology",
+        "normal": 272.64,
+        "estimate": 307.1030303030303,
+        "adjustment": 34.46303030303031,
+        "analogue_years": [
+          1965,
+          1972,
+          1982,
+          1997,
+          2015,
+          2023
+        ],
+        "analogue_anomalies": [
+          72.78000000000003,
+          -11.060000000000002,
+          99.01666666666665,
+          102.32333333333338,
+          -4.613333333333344,
+          120.64666666666665
+        ],
+        "hindcast_years": [
+          2015,
+          2023
+        ],
+        "baseline_mae": 62.629999999999995,
+        "model_mae": 64.32211111111111,
+        "skill_gate": false
+      }
+    },
+    {
+      "region": "UK",
+      "variable": "temperature",
+      "period": "DJF",
+      "model": {
+        "status": "experimental; no demonstrated skill over climatology",
+        "normal": 4.288775335775336,
+        "estimate": 4.817138565138565,
+        "adjustment": 0.5283632293632293,
+        "analogue_years": [
+          1965,
+          1972,
+          1982,
+          1997,
+          2015,
+          2023
+        ],
+        "analogue_anomalies": [
+          0.10932560032560046,
+          0.8891143671143666,
+          0.2842360602360601,
+          1.9031566951566945,
+          1.4972617012617015,
+          1.1289010989010988
+        ],
+        "hindcast_years": [
+          2015,
+          2023
+        ],
+        "baseline_mae": 1.3130814000814002,
+        "model_mae": 0.901935972052639,
+        "skill_gate": false
+      }
+    },
+    {
+      "region": "UK",
+      "variable": "temperature",
+      "period": "JFM",
+      "model": {
+        "status": "experimental; no demonstrated skill over climatology",
+        "normal": 4.799991452991453,
+        "estimate": 5.257254375254375,
+        "adjustment": 0.45726292226292226,
+        "analogue_years": [
+          1965,
+          1972,
+          1982,
+          1997,
+          2015,
+          2023
+        ],
+        "analogue_anomalies": [
+          0.48185551485551503,
+          0.7271623931623932,
+          0.6794892144892146,
+          2.1434855514855515,
+          0.07576597476597424,
+          0.9221334961334957
+        ],
+        "hindcast_years": [
+          2015,
+          2023
+        ],
+        "baseline_mae": 0.498949735449735,
+        "model_mae": 0.44179542124542126,
+        "skill_gate": false
+      }
+    },
+    {
+      "region": "UK",
+      "variable": "temperature",
+      "period": "MAM",
+      "model": {
+        "status": "experimental; no demonstrated skill over climatology",
+        "normal": 8.316666666666666,
+        "estimate": 8.412720685111989,
+        "adjustment": 0.0960540184453229,
+        "analogue_years": [
+          1965,
+          1972,
+          1982,
+          1997,
+          2015,
+          2023
+        ],
+        "analogue_anomalies": [
+          -0.36641304347826154,
+          -0.29880434782608667,
+          -0.4839492753623187,
+          1.102210144927536,
+          -0.1955072463768106,
+          1.2990579710144932
+        ],
+        "hindcast_years": [
+          2015,
+          2023
+        ],
+        "baseline_mae": 0.7472826086956519,
+        "model_mae": 0.756797101449275,
+        "skill_gate": false
+      }
+    },
+    {
+      "region": "UK",
+      "variable": "precipitation",
+      "period": "DJF",
+      "model": {
+        "status": "experimental; no demonstrated skill over climatology",
+        "normal": 348.7266666666667,
+        "estimate": 383.30060606060607,
+        "adjustment": 34.57393939393939,
+        "analogue_years": [
+          1965,
+          1972,
+          1982,
+          1997,
+          2015,
+          2023
+        ],
+        "analogue_anomalies": [
+          60.89333333333332,
+          -34.64333333333332,
+          44.88333333333338,
+          33.553333333333285,
+          162.57999999999998,
+          113.04666666666668
+        ],
+        "hindcast_years": [
+          2015,
+          2023
+        ],
+        "baseline_mae": 137.81333333333333,
+        "model_mae": 118.63407407407408,
+        "skill_gate": false
+      }
+    },
+    {
+      "region": "UK",
+      "variable": "precipitation",
+      "period": "JFM",
+      "model": {
+        "status": "experimental; no demonstrated skill over climatology",
+        "normal": 301.5466666666667,
+        "estimate": 314.78636363636366,
+        "adjustment": 13.239696969696963,
+        "analogue_years": [
+          1965,
+          1972,
+          1982,
+          1997,
+          2015,
+          2023
+        ],
+        "analogue_anomalies": [
+          14.460000000000008,
+          -68.59,
+          36.67666666666662,
+          25.853333333333296,
+          66.86000000000001,
+          70.37666666666667
+        ],
+        "hindcast_years": [
+          2015,
+          2023
+        ],
+        "baseline_mae": 68.61833333333334,
+        "model_mae": 64.38866666666668,
+        "skill_gate": false
+      }
+    },
+    {
+      "region": "UK",
+      "variable": "precipitation",
+      "period": "MAM",
+      "model": {
+        "status": "experimental; no demonstrated skill over climatology",
+        "normal": 223.06333333333333,
+        "estimate": 243.85333333333332,
+        "adjustment": 20.789999999999996,
+        "analogue_years": [
+          1965,
+          1972,
+          1982,
+          1997,
+          2015,
+          2023
+        ],
+        "analogue_anomalies": [
+          52.363333333333316,
+          -12.306666666666672,
+          81.25999999999999,
+          42.18000000000001,
+          -11.083333333333343,
+          76.27666666666664
+        ],
+        "hindcast_years": [
+          2015,
+          2023
+        ],
+        "baseline_mae": 43.67999999999999,
+        "model_mae": 45.142481481481475,
+        "skill_gate": false
+      }
+    }
+  ],
+  "sites": [
+    {
+      "name": "Abertawe / Swansea",
+      "requested_lat": 51.621,
+      "requested_lon": -3.943,
+      "returned_elevation_m": 16.0,
+      "ensemble_elevation_m": 16.0,
+      "days": [
+        {
+          "date": "2026-12-14",
+          "gfs": {
+            "temperature_2m": 11.0,
+            "precipitation": 0.7000000000000001,
+            "snowfall": 0.0,
+            "snow_depth": 0.0,
+            "temperature_850hPa": 6.458333333333333,
+            "temperature_500hPa": -14.183333333333334,
+            "geopotential_height_500hPa": 5711.25,
+            "surface_temperature": 7.9,
+            "soil_temperature_0_to_10cm": 8.2,
+            "freezing_level_height": 2660.0,
+            "wind_gusts_10m": 46.1,
+            "visibility": 320.0,
+            "pressure_msl": 1019.625
+          },
+          "gefs": {
+            "valid_snow_members": 31,
+            "expected_snow_members": 31,
+            "snow_ge_1cm_member_fraction": 0.0,
+            "temperature_2m_median": 11.116666666666667,
+            "precipitation_median": 1.2000000000000002,
+            "snowfall_median": 0.0,
+            "snow_depth_median": 0.0
+          }
+        },
+        {
+          "date": "2026-12-15",
+          "gfs": {
+            "temperature_2m": 11.8125,
+            "precipitation": 3.2,
+            "snowfall": 0.0,
+            "snow_depth": 0.0,
+            "temperature_850hPa": 4.754166666666666,
+            "temperature_500hPa": -15.445833333333333,
+            "geopotential_height_500hPa": 5667.958333333333,
+            "surface_temperature": 9.0,
+            "soil_temperature_0_to_10cm": 10.5,
+            "freezing_level_height": 1640.0,
+            "wind_gusts_10m": 56.5,
+            "visibility": 220.0,
+            "pressure_msl": 1018.6708333333333
+          },
+          "gefs": {
+            "valid_snow_members": 31,
+            "expected_snow_members": 31,
+            "snow_ge_1cm_member_fraction": 0.0,
+            "temperature_2m_median": 11.795833333333333,
+            "precipitation_median": 6.15,
+            "snowfall_median": 0.0,
+            "snow_depth_median": 0.0
+          }
+        },
+        {
+          "date": "2026-12-16",
+          "gfs": {
+            "temperature_2m": 8.766666666666666,
+            "precipitation": 11.0,
+            "snowfall": 0.0,
+            "snow_depth": 0.0,
+            "temperature_850hPa": -0.5333333333333333,
+            "temperature_500hPa": -24.566666666666666,
+            "geopotential_height_500hPa": 5489.916666666667,
+            "surface_temperature": 5.1,
+            "soil_temperature_0_to_10cm": 8.0,
+            "freezing_level_height": 1130.0,
+            "wind_gusts_10m": 61.2,
+            "visibility": 4100.0,
+            "pressure_msl": 1013.1458333333334
+          },
+          "gefs": {
+            "valid_snow_members": 31,
+            "expected_snow_members": 31,
+            "snow_ge_1cm_member_fraction": 0.0,
+            "temperature_2m_median": 9.454166666666667,
+            "precipitation_median": 5.9399999999999995,
+            "snowfall_median": 0.0,
+            "snow_depth_median": 0.0
+          }
+        },
+        {
+          "date": "2026-12-17",
+          "gfs": {
+            "temperature_2m": 8.954166666666667,
+            "precipitation": 16.5,
+            "snowfall": 0.0,
+            "snow_depth": 0.0,
+            "temperature_850hPa": -0.5208333333333334,
+            "temperature_500hPa": -24.475,
+            "geopotential_height_500hPa": 5391.166666666667,
+            "surface_temperature": 5.5,
+            "soil_temperature_0_to_10cm": 7.2,
+            "freezing_level_height": 1030.0,
+            "wind_gusts_10m": 79.2,
+            "visibility": 4060.0,
+            "pressure_msl": 1001.1333333333333
+          },
+          "gefs": {
+            "valid_snow_members": 31,
+            "expected_snow_members": 31,
+            "snow_ge_1cm_member_fraction": 0.0,
+            "temperature_2m_median": 8.541666666666666,
+            "precipitation_median": 12.09,
+            "snowfall_median": 0.0,
+            "snow_depth_median": 0.0
+          }
+        },
+        {
+          "date": "2026-12-18",
+          "gfs": {
+            "temperature_2m": 7.279166666666667,
+            "precipitation": 6.4,
+            "snowfall": 0.0,
+            "snow_depth": 0.0,
+            "temperature_850hPa": -0.7,
+            "temperature_500hPa": -21.95,
+            "geopotential_height_500hPa": 5323.041666666667,
+            "surface_temperature": 4.7,
+            "soil_temperature_0_to_10cm": 7.1,
+            "freezing_level_height": 890.0,
+            "wind_gusts_10m": 71.6,
+            "visibility": 8160.0,
+            "pressure_msl": 990.7416666666667
+          },
+          "gefs": {
+            "valid_snow_members": 31,
+            "expected_snow_members": 31,
+            "snow_ge_1cm_member_fraction": 0.0,
+            "temperature_2m_median": 9.375,
+            "precipitation_median": 10.5,
+            "snowfall_median": 0.0,
+            "snow_depth_median": 0.0
+          }
+        },
+        {
+          "date": "2026-12-19",
+          "gfs": {
+            "temperature_2m": 7.170833333333333,
+            "precipitation": 16.2,
+            "snowfall": 0.21000000000000002,
+            "snow_depth": 0.0,
+            "temperature_850hPa": 0.12916666666666665,
+            "temperature_500hPa": -25.116666666666667,
+            "geopotential_height_500hPa": 5190.958333333333,
+            "surface_temperature": 3.6,
+            "soil_temperature_0_to_10cm": 6.5,
+            "freezing_level_height": 920.0,
+            "wind_gusts_10m": 81.0,
+            "visibility": 2880.0,
+            "pressure_msl": 977.7166666666667
+          },
+          "gefs": {
+            "valid_snow_members": 31,
+            "expected_snow_members": 31,
+            "snow_ge_1cm_member_fraction": 0.0,
+            "temperature_2m_median": 8.075,
+            "precipitation_median": 9.09,
+            "snowfall_median": 0.0,
+            "snow_depth_median": 0.0
+          }
+        },
+        {
+          "date": "2026-12-20",
+          "gfs": {
+            "temperature_2m": 6.333333333333333,
+            "precipitation": 0.30000000000000004,
+            "snowfall": 0.0,
+            "snow_depth": 0.0,
+            "temperature_850hPa": -3.925,
+            "temperature_500hPa": -26.45,
+            "geopotential_height_500hPa": 5390.125,
+            "surface_temperature": 3.7,
+            "soil_temperature_0_to_10cm": 5.6,
+            "freezing_level_height": 800.0,
+            "wind_gusts_10m": 80.3,
+            "visibility": 21700.0,
+            "pressure_msl": 1009.325
+          },
+          "gefs": {
+            "valid_snow_members": 31,
+            "expected_snow_members": 31,
+            "snow_ge_1cm_member_fraction": 0.0,
+            "temperature_2m_median": 6.8,
+            "precipitation_median": 2.73,
+            "snowfall_median": 0.0,
+            "snow_depth_median": 0.0
+          }
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://api.open-meteo.com/v1/forecast?latitude=51.621&longitude=-3.943&timezone=GMT&forecast_days=9&wind_speed_unit=kmh&models=gfs_seamless&hourly=temperature_2m%2Cprecipitation%2Csnowfall%2Csnow_depth%2Ctemperature_850hPa%2Ctemperature_500hPa%2Cgeopotential_height_500hPa%2Csurface_temperature%2Csoil_temperature_0_to_10cm%2Cfreezing_level_height%2Cwind_gusts_10m%2Cvisibility%2Cpressure_msl",
+          "retrieved_utc": "2026-12-13T17:30:53.629462+00:00",
+          "sha256": "c66699f47d3473480e153369e51bd9479ea874b6e3fbca72405a09f85f925816",
+          "bytes": 21009
+        },
+        {
+          "url": "https://ensemble-api.open-meteo.com/v1/ensemble?latitude=51.621&longitude=-3.943&timezone=GMT&forecast_days=9&wind_speed_unit=kmh&models=gfs025&hourly=temperature_2m%2Cprecipitation%2Csnowfall%2Csnow_depth",
+          "retrieved_utc": "2026-12-13T17:30:58.466173+00:00",
+          "sha256": "cf6d7c4e7af8c09d0df847eee3e84c49163bda9a80d461aaa5928c7ffc2e32b5",
+          "bytes": 140471
+        }
+      ]
+    },
+    {
+      "name": "Caerdydd / Cardiff",
+      "requested_lat": 51.481,
+      "requested_lon": -3.179,
+      "returned_elevation_m": 14.0,
+      "ensemble_elevation_m": 14.0,
+      "days": [
+        {
+          "date": "2026-12-14",
+          "gfs": {
+            "temperature_2m": 10.566666666666666,
+            "precipitation": 0.0,
+            "snowfall": 0.0,
+            "snow_depth": 0.0,
+            "temperature_850hPa": 7.041666666666667,
+            "temperature_500hPa": -14.491666666666667,
+            "geopotential_height_500hPa": 5717.625,
+            "surface_temperature": 7.9,
+            "soil_temperature_0_to_10cm": 7.8,
+            "freezing_level_height": 2760.0,
+            "wind_gusts_10m": 50.4,
+            "visibility": 11840.0,
+            "pressure_msl": 1020.2166666666667
+          },
+          "gefs": {
+            "valid_snow_members": 31,
+            "expected_snow_members": 31,
+            "snow_ge_1cm_member_fraction": 0.0,
+            "temperature_2m_median": 10.883333333333333,
+            "precipitation_median": 0.09,
+            "snowfall_median": 0.0,
+            "snow_depth_median": null
+          }
+        },
+        {
+          "date": "2026-12-15",
+          "gfs": {
+            "temperature_2m": 11.725,
+            "precipitation": 0.6000000000000001,
+            "snowfall": 0.0,
+            "snow_depth": 0.0,
+            "temperature_850hPa": 4.566666666666666,
+            "temperature_500hPa": -14.891666666666666,
+            "geopotential_height_500hPa": 5682.083333333333,
+            "surface_temperature": 8.1,
+            "soil_temperature_0_to_10cm": 10.0,
+            "freezing_level_height": 1770.0,
+            "wind_gusts_10m": 56.2,
+            "visibility": 21640.0,
+            "pressure_msl": 1019.7666666666667
+          },
+          "gefs": {
+            "valid_snow_members": 31,
+            "expected_snow_members": 31,
+            "snow_ge_1cm_member_fraction": 0.0,
+            "temperature_2m_median": 12.020833333333334,
+            "precipitation_median": 1.98,
+            "snowfall_median": 0.0,
+            "snow_depth_median": null
+          }
+        },
+        {
+          "date": "2026-12-16",
+          "gfs": {
+            "temperature_2m": 9.133333333333333,
+            "precipitation": 7.9,
+            "snowfall": 0.0,
+            "snow_depth": 0.0,
+            "temperature_850hPa": 0.09166666666666666,
+            "temperature_500hPa": -23.954166666666666,
+            "geopotential_height_500hPa": 5509.958333333333,
+            "surface_temperature": 4.5,
+            "soil_temperature_0_to_10cm": 7.6,
+            "freezing_level_height": 1190.0,
+            "wind_gusts_10m": 63.4,
+            "visibility": 6400.0,
+            "pressure_msl": 1013.7541666666667
+          },
+          "gefs": {
+            "valid_snow_members": 31,
+            "expected_snow_members": 31,
+            "snow_ge_1cm_member_fraction": 0.0,
+            "temperature_2m_median": 9.691666666666666,
+            "precipitation_median": 3.5100000000000002,
+            "snowfall_median": 0.0,
+            "snow_depth_median": null
+          }
+        },
+        {
+          "date": "2026-12-17",
+          "gfs": {
+            "temperature_2m": 9.104166666666666,
+            "precipitation": 10.6,
+            "snowfall": 0.0,
+            "snow_depth": 0.0,
+            "temperature_850hPa": -0.2833333333333333,
+            "temperature_500hPa": -24.354166666666668,
+            "geopotential_height_500hPa": 5406.083333333333,
+            "surface_temperature": 5.0,
+            "soil_temperature_0_to_10cm": 6.7,
+            "freezing_level_height": 1050.0,
+            "wind_gusts_10m": 83.2,
+            "visibility": 4380.0,
+            "pressure_msl": 1002.4916666666667
+          },
+          "gefs": {
+            "valid_snow_members": 31,
+            "expected_snow_members": 31,
+            "snow_ge_1cm_member_fraction": 0.0,
+            "temperature_2m_median": 8.733333333333334,
+            "precipitation_median": 8.1,
+            "snowfall_median": 0.0,
+            "snow_depth_median": null
+          }
+        },
+        {
+          "date": "2026-12-18",
+          "gfs": {
+            "temperature_2m": 7.591666666666667,
+            "precipitation": 3.2,
+            "snowfall": 0.0,
+            "snow_depth": 0.0,
+            "temperature_850hPa": -0.6208333333333333,
+            "temperature_500hPa": -21.825,
+            "geopotential_height_500hPa": 5333.333333333333,
+            "surface_temperature": 4.2,
+            "soil_temperature_0_to_10cm": 6.7,
+            "freezing_level_height": 940.0,
+            "wind_gusts_10m": 69.5,
+            "visibility": 13420.0,
+            "pressure_msl": 991.5375
+          },
+          "gefs": {
+            "valid_snow_members": 31,
+            "expected_snow_members": 31,
+            "snow_ge_1cm_member_fraction": 0.06451612903225806,
+            "temperature_2m_median": 9.55,
+            "precipitation_median": 7.98,
+            "snowfall_median": 0.0,
+            "snow_depth_median": null
+          }
+        },
+        {
+          "date": "2026-12-19",
+          "gfs": {
+            "temperature_2m": 7.4,
+            "precipitation": 8.1,
+            "snowfall": 0.0,
+            "snow_depth": 0.0,
+            "temperature_850hPa": 0.17916666666666667,
+            "temperature_500hPa": -24.916666666666668,
+            "geopotential_height_500hPa": 5204.375,
+            "surface_temperature": 3.5,
+            "soil_temperature_0_to_10cm": 6.3,
+            "freezing_level_height": 940.0,
+            "wind_gusts_10m": 78.1,
+            "visibility": 8060.0,
+            "pressure_msl": 978.4541666666667
+          },
+          "gefs": {
+            "valid_snow_members": 31,
+            "expected_snow_members": 31,
+            "snow_ge_1cm_member_fraction": 0.16129032258064516,
+            "temperature_2m_median": 8.504166666666666,
+            "precipitation_median": 7.9799999999999995,
+            "snowfall_median": 0.21000000000000002,
+            "snow_depth_median": null
+          }
+        },
+        {
+          "date": "2026-12-20",
+          "gfs": {
+            "temperature_2m": 6.5875,
+            "precipitation": 0.0,
+            "snowfall": 0.0,
+            "snow_depth": 0.0,
+            "temperature_850hPa": -3.379166666666667,
+            "temperature_500hPa": -26.995833333333334,
+            "geopotential_height_500hPa": 5387.416666666667,
+            "surface_temperature": 3.0,
+            "soil_temperature_0_to_10cm": 5.4,
+            "freezing_level_height": 790.0,
+            "wind_gusts_10m": 76.0,
+            "visibility": 24140.0,
+            "pressure_msl": 1008.725
+          },
+          "gefs": {
+            "valid_snow_members": 31,
+            "expected_snow_members": 31,
+            "snow_ge_1cm_member_fraction": 0.03225806451612903,
+            "temperature_2m_median": 7.145833333333333,
+            "precipitation_median": 1.8,
+            "snowfall_median": 0.0,
+            "snow_depth_median": null
+          }
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://api.open-meteo.com/v1/forecast?latitude=51.481&longitude=-3.179&timezone=GMT&forecast_days=9&wind_speed_unit=kmh&models=gfs_seamless&hourly=temperature_2m%2Cprecipitation%2Csnowfall%2Csnow_depth%2Ctemperature_850hPa%2Ctemperature_500hPa%2Cgeopotential_height_500hPa%2Csurface_temperature%2Csoil_temperature_0_to_10cm%2Cfreezing_level_height%2Cwind_gusts_10m%2Cvisibility%2Cpressure_msl",
+          "retrieved_utc": "2026-12-13T17:30:53.632886+00:00",
+          "sha256": "f7b6b4fd37e93025b0626ab4029408d6e38ea72c34daa993ef7ae1d13ea6df12",
+          "bytes": 21036
+        },
+        {
+          "url": "https://ensemble-api.open-meteo.com/v1/ensemble?latitude=51.481&longitude=-3.179&timezone=GMT&forecast_days=9&wind_speed_unit=kmh&models=gfs025&hourly=temperature_2m%2Cprecipitation%2Csnowfall%2Csnow_depth",
+          "retrieved_utc": "2026-12-13T17:30:58.506074+00:00",
+          "sha256": "f6cbf5c25c560d5a0e654cc1e72c78f95b214b763edaed771d51b7b2cf9e1b12",
+          "bytes": 140486
+        }
+      ]
+    },
+    {
+      "name": "Aberystwyth",
+      "requested_lat": 52.415,
+      "requested_lon": -4.082,
+      "returned_elevation_m": 6.0,
+      "ensemble_elevation_m": 6.0,
+      "days": [
+        {
+          "date": "2026-12-14",
+          "gfs": {
+            "temperature_2m": 11.291666666666666,
+            "precipitation": 4.7,
+            "snowfall": 0.0,
+            "snow_depth": 0.0,
+            "temperature_850hPa": 6.529166666666667,
+            "temperature_500hPa": -13.995833333333334,
+            "geopotential_height_500hPa": 5695.25,
+            "surface_temperature": 9.0,
+            "soil_temperature_0_to_10cm": 8.7,
+            "freezing_level_height": 2610.0,
+            "wind_gusts_10m": 48.2,
+            "visibility": 660.0,
+            "pressure_msl": 1017.8291666666667
+          },
+          "gefs": {
+            "valid_snow_members": 31,
+            "expected_snow_members": 31,
+            "snow_ge_1cm_member_fraction": 0.0,
+            "temperature_2m_median": 10.441666666666666,
+            "precipitation_median": 3.9,
+            "snowfall_median": 0.0,
+            "snow_depth_median": 0.0
+          }
+        },
+        {
+          "date": "2026-12-15",
+          "gfs": {
+            "temperature_2m": 12.095833333333333,
+            "precipitation": 14.200000000000001,
+            "snowfall": 0.0,
+            "snow_depth": 0.0,
+            "temperature_850hPa": 4.854166666666667,
+            "temperature_500hPa": -15.929166666666667,
+            "geopotential_height_500hPa": 5648.666666666667,
+            "surface_temperature": 9.9,
+            "soil_temperature_0_to_10cm": 10.9,
+            "freezing_level_height": 1930.0,
+            "wind_gusts_10m": 63.7,
+            "visibility": 240.0,
+            "pressure_msl": 1017.0291666666667
+          },
+          "gefs": {
+            "valid_snow_members": 31,
+            "expected_snow_members": 31,
+            "snow_ge_1cm_member_fraction": 0.0,
+            "temperature_2m_median": 11.2375,
+            "precipitation_median": 9.96,
+            "snowfall_median": 0.0,
+            "snow_depth_median": 0.0
+          }
+        },
+        {
+          "date": "2026-12-16",
+          "gfs": {
+            "temperature_2m": 8.325,
+            "precipitation": 10.5,
+            "snowfall": 0.0,
+            "snow_depth": 0.0,
+            "temperature_850hPa": -1.0875,
+            "temperature_500hPa": -25.025,
+            "geopotential_height_500hPa": 5466.291666666667,
+            "surface_temperature": 4.6,
+            "soil_temperature_0_to_10cm": 7.7,
+            "freezing_level_height": 1000.0,
+            "wind_gusts_10m": 66.2,
+            "visibility": 380.0,
+            "pressure_msl": 1011.8166666666667
+          },
+          "gefs": {
+            "valid_snow_members": 31,
+            "expected_snow_members": 31,
+            "snow_ge_1cm_member_fraction": 0.0,
+            "temperature_2m_median": 8.341666666666667,
+            "precipitation_median": 7.680000000000001,
+            "snowfall_median": 0.0,
+            "snow_depth_median": 0.0
+          }
+        },
+        {
+          "date": "2026-12-17",
+          "gfs": {
+            "temperature_2m": 8.575,
+            "precipitation": 15.0,
+            "snowfall": 0.0,
+            "snow_depth": 0.0,
+            "temperature_850hPa": -0.8041666666666667,
+            "temperature_500hPa": -25.129166666666666,
+            "geopotential_height_500hPa": 5362.625,
+            "surface_temperature": 4.8,
+            "soil_temperature_0_to_10cm": 6.9,
+            "freezing_level_height": 980.0,
+            "wind_gusts_10m": 77.8,
+            "visibility": 6020.0,
+            "pressure_msl": 999.1125
+          },
+          "gefs": {
+            "valid_snow_members": 31,
+            "expected_snow_members": 31,
+            "snow_ge_1cm_member_fraction": 0.0,
+            "temperature_2m_median": 7.729166666666667,
+            "precipitation_median": 12.39,
+            "snowfall_median": 0.0,
+            "snow_depth_median": 0.0
+          }
+        },
+        {
+          "date": "2026-12-18",
+          "gfs": {
+            "temperature_2m": 6.966666666666667,
+            "precipitation": 14.8,
+            "snowfall": 0.0,
+            "snow_depth": 0.0,
+            "temperature_850hPa": -0.3958333333333333,
+            "temperature_500hPa": -22.233333333333334,
+            "geopotential_height_500hPa": 5296.041666666667,
+            "surface_temperature": 5.1,
+            "soil_temperature_0_to_10cm": 6.8,
+            "freezing_level_height": 860.0,
+            "wind_gusts_10m": 76.7,
+            "visibility": 3720.0,
+            "pressure_msl": 987.9375
+          },
+          "gefs": {
+            "valid_snow_members": 31,
+            "expected_snow_members": 31,
+            "snow_ge_1cm_member_fraction": 0.0,
+            "temperature_2m_median": 8.329166666666667,
+            "precipitation_median": 12.09,
+            "snowfall_median": 0.0,
+            "snow_depth_median": 0.0
+          }
+        },
+        {
+          "date": "2026-12-19",
+          "gfs": {
+            "temperature_2m": 7.620833333333334,
+            "precipitation": 12.3,
+            "snowfall": 0.0,
+            "snow_depth": 0.0,
+            "temperature_850hPa": 0.04583333333333335,
+            "temperature_500hPa": -25.575,
+            "geopotential_height_500hPa": 5164.333333333333,
+            "surface_temperature": 6.4,
+            "soil_temperature_0_to_10cm": 6.9,
+            "freezing_level_height": 890.0,
+            "wind_gusts_10m": 84.6,
+            "visibility": 5360.0,
+            "pressure_msl": 975.4958333333333
+          },
+          "gefs": {
+            "valid_snow_members": 31,
+            "expected_snow_members": 31,
+            "snow_ge_1cm_member_fraction": 0.0,
+            "temperature_2m_median": 7.541666666666667,
+            "precipitation_median": 11.879999999999999,
+            "snowfall_median": 0.0,
+            "snow_depth_median": 0.0
+          }
+        },
+        {
+          "date": "2026-12-20",
+          "gfs": {
+            "temperature_2m": 6.541666666666667,
+            "precipitation": 9.0,
+            "snowfall": 0.0,
+            "snow_depth": 0.0,
+            "temperature_850hPa": -4.216666666666667,
+            "temperature_500hPa": -27.0,
+            "geopotential_height_500hPa": 5369.833333333333,
+            "surface_temperature": 4.4,
+            "soil_temperature_0_to_10cm": 6.2,
+            "freezing_level_height": 790.0,
+            "wind_gusts_10m": 79.6,
+            "visibility": 11760.0,
+            "pressure_msl": 1007.9625
+          },
+          "gefs": {
+            "valid_snow_members": 31,
+            "expected_snow_members": 31,
+            "snow_ge_1cm_member_fraction": 0.0,
+            "temperature_2m_median": 6.679166666666667,
+            "precipitation_median": 7.0200000000000005,
+            "snowfall_median": 0.0,
+            "snow_depth_median": 0.0
+          }
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://api.open-meteo.com/v1/forecast?latitude=52.415&longitude=-4.082&timezone=GMT&forecast_days=9&wind_speed_unit=kmh&models=gfs_seamless&hourly=temperature_2m%2Cprecipitation%2Csnowfall%2Csnow_depth%2Ctemperature_850hPa%2Ctemperature_500hPa%2Cgeopotential_height_500hPa%2Csurface_temperature%2Csoil_temperature_0_to_10cm%2Cfreezing_level_height%2Cwind_gusts_10m%2Cvisibility%2Cpressure_msl",
+          "retrieved_utc": "2026-12-13T17:30:53.652804+00:00",
+          "sha256": "1543351e456b4c7818da48d61f6f10eecb7e66bb3543106bfa8ee13bebd0ef32",
+          "bytes": 21002
+        },
+        {
+          "url": "https://ensemble-api.open-meteo.com/v1/ensemble?latitude=52.415&longitude=-4.082&timezone=GMT&forecast_days=9&wind_speed_unit=kmh&models=gfs025&hourly=temperature_2m%2Cprecipitation%2Csnowfall%2Csnow_depth",
+          "retrieved_utc": "2026-12-13T17:30:58.807726+00:00",
+          "sha256": "31331898b7603305b231006a0db341ef3255e93997271e958982ad3cdf246cdf",
+          "bytes": 139652
+        }
+      ]
+    },
+    {
+      "name": "Wrecsam / Wrexham",
+      "requested_lat": 53.046,
+      "requested_lon": -2.992,
+      "returned_elevation_m": 87.0,
+      "ensemble_elevation_m": 87.0,
+      "days": [
+        {
+          "date": "2026-12-14",
+          "gfs": {
+            "temperature_2m": 11.841666666666667,
+            "precipitation": 0.0,
+            "snowfall": 0.0,
+            "snow_depth": 0.0,
+            "temperature_850hPa": 8.645833333333334,
+            "temperature_500hPa": -14.829166666666666,
+            "geopotential_height_500hPa": 5688.708333333333,
+            "surface_temperature": 8.4,
+            "soil_temperature_0_to_10cm": 8.1,
+            "freezing_level_height": 2790.0,
+            "wind_gusts_10m": 55.4,
+            "visibility": 24140.0,
+            "pressure_msl": 1015.9708333333333
+          },
+          "gefs": {
+            "valid_snow_members": 31,
+            "expected_snow_members": 31,
+            "snow_ge_1cm_member_fraction": 0.0,
+            "temperature_2m_median": 10.866666666666667,
+            "precipitation_median": 0.39,
+            "snowfall_median": 0.0,
+            "snow_depth_median": 0.0
+          }
+        },
+        {
+          "date": "2026-12-15",
+          "gfs": {
+            "temperature_2m": 12.029166666666667,
+            "precipitation": 1.1,
+            "snowfall": 0.0,
+            "snow_depth": 0.0,
+            "temperature_850hPa": 5.2875,
+            "temperature_500hPa": -16.170833333333334,
+            "geopotential_height_500hPa": 5650.875,
+            "surface_temperature": 8.7,
+            "soil_temperature_0_to_10cm": 10.5,
+            "freezing_level_height": 2260.0,
+            "wind_gusts_10m": 55.4,
+            "visibility": 23260.0,
+            "pressure_msl": 1016.4333333333333
+          },
+          "gefs": {
+            "valid_snow_members": 31,
+            "expected_snow_members": 31,
+            "snow_ge_1cm_member_fraction": 0.0,
+            "temperature_2m_median": 11.758333333333333,
+            "precipitation_median": 2.8200000000000003,
+            "snowfall_median": 0.0,
+            "snow_depth_median": 0.0
+          }
+        },
+        {
+          "date": "2026-12-16",
+          "gfs": {
+            "temperature_2m": 7.720833333333333,
+            "precipitation": 2.9000000000000004,
+            "snowfall": 0.0,
+            "snow_depth": 0.0,
+            "temperature_850hPa": -0.3333333333333333,
+            "temperature_500hPa": -24.670833333333334,
+            "geopotential_height_500hPa": 5470.166666666667,
+            "surface_temperature": 3.3,
+            "soil_temperature_0_to_10cm": 6.5,
+            "freezing_level_height": 1030.0,
+            "wind_gusts_10m": 63.4,
+            "visibility": 12260.0,
+            "pressure_msl": 1011.0166666666667
+          },
+          "gefs": {
+            "valid_snow_members": 31,
+            "expected_snow_members": 31,
+            "snow_ge_1cm_member_fraction": 0.0,
+            "temperature_2m_median": 7.9875,
+            "precipitation_median": 3.57,
+            "snowfall_median": 0.0,
+            "snow_depth_median": 0.0
+          }
+        },
+        {
+          "date": "2026-12-17",
+          "gfs": {
+            "temperature_2m": 7.6000000000000005,
+            "precipitation": 5.7,
+            "snowfall": 0.0,
+            "snow_depth": 0.0,
+            "temperature_850hPa": -0.5791666666666666,
+            "temperature_500hPa": -25.5,
+            "geopotential_height_500hPa": 5360.791666666667,
+            "surface_temperature": 3.6,
+            "soil_temperature_0_to_10cm": 5.9,
+            "freezing_level_height": 940.0,
+            "wind_gusts_10m": 76.0,
+            "visibility": 5220.0,
+            "pressure_msl": 998.4875
+          },
+          "gefs": {
+            "valid_snow_members": 31,
+            "expected_snow_members": 31,
+            "snow_ge_1cm_member_fraction": 0.0,
+            "temperature_2m_median": 6.270833333333333,
+            "precipitation_median": 5.67,
+            "snowfall_median": 0.0,
+            "snow_depth_median": 0.0
+          }
+        },
+        {
+          "date": "2026-12-18",
+          "gfs": {
+            "temperature_2m": 5.833333333333333,
+            "precipitation": 7.2,
+            "snowfall": 0.0,
+            "snow_depth": 0.0,
+            "temperature_850hPa": -0.5458333333333334,
+            "temperature_500hPa": -22.825,
+            "geopotential_height_500hPa": 5282.833333333333,
+            "surface_temperature": 3.7,
+            "soil_temperature_0_to_10cm": 5.9,
+            "freezing_level_height": 860.0,
+            "wind_gusts_10m": 61.9,
+            "visibility": 9600.0,
+            "pressure_msl": 986.2583333333333
+          },
+          "gefs": {
+            "valid_snow_members": 31,
+            "expected_snow_members": 31,
+            "snow_ge_1cm_member_fraction": 0.0,
+            "temperature_2m_median": 7.025,
+            "precipitation_median": 6.0,
+            "snowfall_median": 0.0,
+            "snow_depth_median": 0.0
+          }
+        },
+        {
+          "date": "2026-12-19",
+          "gfs": {
+            "temperature_2m": 6.566666666666666,
+            "precipitation": 12.3,
+            "snowfall": 0.21000000000000002,
+            "snow_depth": 0.0,
+            "temperature_850hPa": 0.05833333333333333,
+            "temperature_500hPa": -25.066666666666666,
+            "geopotential_height_500hPa": 5158.625,
+            "surface_temperature": 3.3,
+            "soil_temperature_0_to_10cm": 6.0,
+            "freezing_level_height": 860.0,
+            "wind_gusts_10m": 69.1,
+            "visibility": 6900.0,
+            "pressure_msl": 973.9833333333333
+          },
+          "gefs": {
+            "valid_snow_members": 31,
+            "expected_snow_members": 31,
+            "snow_ge_1cm_member_fraction": 0.0967741935483871,
+            "temperature_2m_median": 6.391666666666667,
+            "precipitation_median": 7.8,
+            "snowfall_median": 0.06,
+            "snow_depth_median": 0.0
+          }
+        },
+        {
+          "date": "2026-12-20",
+          "gfs": {
+            "temperature_2m": 5.420833333333333,
+            "precipitation": 0.30000000000000004,
+            "snowfall": 0.0,
+            "snow_depth": 0.0,
+            "temperature_850hPa": -4.041666666666667,
+            "temperature_500hPa": -27.241666666666667,
+            "geopotential_height_500hPa": 5344.5,
+            "surface_temperature": 3.2,
+            "soil_temperature_0_to_10cm": 5.2,
+            "freezing_level_height": 720.0,
+            "wind_gusts_10m": 70.6,
+            "visibility": 24140.0,
+            "pressure_msl": 1005.55
+          },
+          "gefs": {
+            "valid_snow_members": 31,
+            "expected_snow_members": 31,
+            "snow_ge_1cm_member_fraction": 0.0,
+            "temperature_2m_median": 5.195833333333333,
+            "precipitation_median": 1.62,
+            "snowfall_median": 0.0,
+            "snow_depth_median": 0.0
+          }
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://api.open-meteo.com/v1/forecast?latitude=53.046&longitude=-2.992&timezone=GMT&forecast_days=9&wind_speed_unit=kmh&models=gfs_seamless&hourly=temperature_2m%2Cprecipitation%2Csnowfall%2Csnow_depth%2Ctemperature_850hPa%2Ctemperature_500hPa%2Cgeopotential_height_500hPa%2Csurface_temperature%2Csoil_temperature_0_to_10cm%2Cfreezing_level_height%2Cwind_gusts_10m%2Cvisibility%2Cpressure_msl",
+          "retrieved_utc": "2026-12-13T17:31:02.969106+00:00",
+          "sha256": "1b142655a4b38ddd48a3dc4f1bf3f1ce139250a8ad007f3bc10d4fa934f60573",
+          "bytes": 21034
+        },
+        {
+          "url": "https://ensemble-api.open-meteo.com/v1/ensemble?latitude=53.046&longitude=-2.992&timezone=GMT&forecast_days=9&wind_speed_unit=kmh&models=gfs025&hourly=temperature_2m%2Cprecipitation%2Csnowfall%2Csnow_depth",
+          "retrieved_utc": "2026-12-13T17:31:06.728058+00:00",
+          "sha256": "d1d1765d22a23b1185e113638570c561c670447959a1025c4af42a858dfef769",
+          "bytes": 139616
+        }
+      ]
+    },
+    {
+      "name": "Bangor",
+      "requested_lat": 53.228,
+      "requested_lon": -4.129,
+      "returned_elevation_m": 42.0,
+      "ensemble_elevation_m": 42.0,
+      "days": [
+        {
+          "date": "2026-12-14",
+          "gfs": {
+            "temperature_2m": 11.491666666666667,
+            "precipitation": 6.9,
+            "snowfall": 0.0,
+            "snow_depth": 0.0,
+            "temperature_850hPa": 7.0875,
+            "temperature_500hPa": -14.216666666666667,
+            "geopotential_height_500hPa": 5677.916666666667,
+            "surface_temperature": 10.1,
+            "soil_temperature_0_to_10cm": 8.9,
+            "freezing_level_height": 2760.0,
+            "wind_gusts_10m": 66.6,
+            "visibility": 180.0,
+            "pressure_msl": 1015.2458333333334
+          },
+          "gefs": {
+            "valid_snow_members": 31,
+            "expected_snow_members": 31,
+            "snow_ge_1cm_member_fraction": 0.0,
+            "temperature_2m_median": 11.508333333333333,
+            "precipitation_median": 4.17,
+            "snowfall_median": 0.0,
+            "snow_depth_median": 0.0
+          }
+        },
+        {
+          "date": "2026-12-15",
+          "gfs": {
+            "temperature_2m": 11.625,
+            "precipitation": 4.8,
+            "snowfall": 0.0,
+            "snow_depth": 0.0,
+            "temperature_850hPa": 4.85,
+            "temperature_500hPa": -16.504166666666666,
+            "geopotential_height_500hPa": 5626.958333333333,
+            "surface_temperature": 9.4,
+            "soil_temperature_0_to_10cm": 10.6,
+            "freezing_level_height": 2000.0,
+            "wind_gusts_10m": 75.6,
+            "visibility": 240.0,
+            "pressure_msl": 1014.9708333333333
+          },
+          "gefs": {
+            "valid_snow_members": 31,
+            "expected_snow_members": 31,
+            "snow_ge_1cm_member_fraction": 0.0,
+            "temperature_2m_median": 11.6125,
+            "precipitation_median": 10.35,
+            "snowfall_median": 0.0,
+            "snow_depth_median": 0.0
+          }
+        },
+        {
+          "date": "2026-12-16",
+          "gfs": {
+            "temperature_2m": 8.391666666666667,
+            "precipitation": 13.9,
+            "snowfall": 0.0,
+            "snow_depth": 0.0,
+            "temperature_850hPa": -1.3416666666666668,
+            "temperature_500hPa": -25.520833333333332,
+            "geopotential_height_500hPa": 5440.041666666667,
+            "surface_temperature": 5.7,
+            "soil_temperature_0_to_10cm": 7.6,
+            "freezing_level_height": 950.0,
+            "wind_gusts_10m": 61.2,
+            "visibility": 3240.0,
+            "pressure_msl": 1009.975
+          },
+          "gefs": {
+            "valid_snow_members": 31,
+            "expected_snow_members": 31,
+            "snow_ge_1cm_member_fraction": 0.0,
+            "temperature_2m_median": 8.320833333333333,
+            "precipitation_median": 8.97,
+            "snowfall_median": 0.0,
+            "snow_depth_median": 0.0
+          }
+        },
+        {
+          "date": "2026-12-17",
+          "gfs": {
+            "temperature_2m": 8.475,
+            "precipitation": 13.4,
+            "snowfall": 0.0,
+            "snow_depth": 0.0,
+            "temperature_850hPa": -0.7791666666666667,
+            "temperature_500hPa": -25.3625,
+            "geopotential_height_500hPa": 5335.291666666667,
+            "surface_temperature": 5.3,
+            "soil_temperature_0_to_10cm": 7.0,
+            "freezing_level_height": 920.0,
+            "wind_gusts_10m": 85.0,
+            "visibility": 3840.0,
+            "pressure_msl": 996.1666666666666
+          },
+          "gefs": {
+            "valid_snow_members": 31,
+            "expected_snow_members": 31,
+            "snow_ge_1cm_member_fraction": 0.0,
+            "temperature_2m_median": 8.204166666666666,
+            "precipitation_median": 11.73,
+            "snowfall_median": 0.0,
+            "snow_depth_median": 0.0
+          }
+        },
+        {
+          "date": "2026-12-18",
+          "gfs": {
+            "temperature_2m": 6.920833333333333,
+            "precipitation": 15.1,
+            "snowfall": 0.0,
+            "snow_depth": 0.0,
+            "temperature_850hPa": -0.4375,
+            "temperature_500hPa": -22.691666666666666,
+            "geopotential_height_500hPa": 5272.291666666667,
+            "surface_temperature": 4.9,
+            "soil_temperature_0_to_10cm": 6.7,
+            "freezing_level_height": 860.0,
+            "wind_gusts_10m": 77.8,
+            "visibility": 4280.0,
+            "pressure_msl": 984.8541666666666
+          },
+          "gefs": {
+            "valid_snow_members": 31,
+            "expected_snow_members": 31,
+            "snow_ge_1cm_member_fraction": 0.03225806451612903,
+            "temperature_2m_median": 8.345833333333333,
+            "precipitation_median": 10.860000000000001,
+            "snowfall_median": 0.0,
+            "snow_depth_median": 0.0
+          }
+        },
+        {
+          "date": "2026-12-19",
+          "gfs": {
+            "temperature_2m": 7.4875,
+            "precipitation": 9.9,
+            "snowfall": 0.0,
+            "snow_depth": 0.0,
+            "temperature_850hPa": -0.17916666666666667,
+            "temperature_500hPa": -25.629166666666666,
+            "geopotential_height_500hPa": 5146.958333333333,
+            "surface_temperature": 4.2,
+            "soil_temperature_0_to_10cm": 6.7,
+            "freezing_level_height": 820.0,
+            "wind_gusts_10m": 81.4,
+            "visibility": 2960.0,
+            "pressure_msl": 973.6208333333333
+          },
+          "gefs": {
+            "valid_snow_members": 31,
+            "expected_snow_members": 31,
+            "snow_ge_1cm_member_fraction": 0.1935483870967742,
+            "temperature_2m_median": 7.758333333333333,
+            "precipitation_median": 8.82,
+            "snowfall_median": 0.39,
+            "snow_depth_median": 0.0
+          }
+        },
+        {
+          "date": "2026-12-20",
+          "gfs": {
+            "temperature_2m": 6.5375,
+            "precipitation": 3.0,
+            "snowfall": 0.0,
+            "snow_depth": 0.0,
+            "temperature_850hPa": -4.25,
+            "temperature_500hPa": -27.283333333333335,
+            "geopotential_height_500hPa": 5355.625,
+            "surface_temperature": 4.0,
+            "soil_temperature_0_to_10cm": 5.7,
+            "freezing_level_height": 760.0,
+            "wind_gusts_10m": 76.3,
+            "visibility": 17680.0,
+            "pressure_msl": 1006.6833333333333
+          },
+          "gefs": {
+            "valid_snow_members": 31,
+            "expected_snow_members": 31,
+            "snow_ge_1cm_member_fraction": 0.0,
+            "temperature_2m_median": 6.808333333333334,
+            "precipitation_median": 5.49,
+            "snowfall_median": 0.06,
+            "snow_depth_median": 0.0
+          }
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://api.open-meteo.com/v1/forecast?latitude=53.228&longitude=-4.129&timezone=GMT&forecast_days=9&wind_speed_unit=kmh&models=gfs_seamless&hourly=temperature_2m%2Cprecipitation%2Csnowfall%2Csnow_depth%2Ctemperature_850hPa%2Ctemperature_500hPa%2Cgeopotential_height_500hPa%2Csurface_temperature%2Csoil_temperature_0_to_10cm%2Cfreezing_level_height%2Cwind_gusts_10m%2Cvisibility%2Cpressure_msl",
+          "retrieved_utc": "2026-12-13T17:31:02.764871+00:00",
+          "sha256": "e0c72a8a9c72b780cbd02e8662c4f38baad4da3a59b029ae443513c1fb948f74",
+          "bytes": 21026
+        },
+        {
+          "url": "https://ensemble-api.open-meteo.com/v1/ensemble?latitude=53.228&longitude=-4.129&timezone=GMT&forecast_days=9&wind_speed_unit=kmh&models=gfs025&hourly=temperature_2m%2Cprecipitation%2Csnowfall%2Csnow_depth",
+          "retrieved_utc": "2026-12-13T17:31:06.754911+00:00",
+          "sha256": "b6b0e6c7fddd62b959bd0580ebd4f97abd1aa14e89aeeb50721c100f66ba4d75",
+          "bytes": 140057
+        }
+      ]
+    },
+    {
+      "name": "Pen y Fan (summit proxy)",
+      "requested_lat": 51.884,
+      "requested_lon": -3.436,
+      "returned_elevation_m": 886.0,
+      "ensemble_elevation_m": 886.0,
+      "days": [
+        {
+          "date": "2026-12-14",
+          "gfs": {
+            "temperature_2m": 5.520833333333333,
+            "precipitation": 0.6000000000000001,
+            "snowfall": 0.0,
+            "snow_depth": 0.0,
+            "temperature_850hPa": 7.183333333333334,
+            "temperature_500hPa": -14.495833333333334,
+            "geopotential_height_500hPa": 5709.791666666667,
+            "surface_temperature": 2.9,
+            "soil_temperature_0_to_10cm": 2.8,
+            "freezing_level_height": 2840.0,
+            "wind_gusts_10m": 55.4,
+            "visibility": 60.0,
+            "pressure_msl": 1018.8666666666667
+          },
+          "gefs": {
+            "valid_snow_members": 31,
+            "expected_snow_members": 31,
+            "snow_ge_1cm_member_fraction": 0.0,
+            "temperature_2m_median": 5.525,
+            "precipitation_median": 0.81,
+            "snowfall_median": 0.0,
+            "snow_depth_median": 0.0
+          }
+        },
+        {
+          "date": "2026-12-15",
+          "gfs": {
+            "temperature_2m": 6.2875,
+            "precipitation": 3.3000000000000003,
+            "snowfall": 0.0,
+            "snow_depth": 0.0,
+            "temperature_850hPa": 4.6875,
+            "temperature_500hPa": -15.275,
+            "geopotential_height_500hPa": 5669.0,
+            "surface_temperature": 2.9,
+            "soil_temperature_0_to_10cm": 5.0,
+            "freezing_level_height": 1500.0,
+            "wind_gusts_10m": 59.0,
+            "visibility": 80.0,
+            "pressure_msl": 1018.3833333333333
+          },
+          "gefs": {
+            "valid_snow_members": 31,
+            "expected_snow_members": 31,
+            "snow_ge_1cm_member_fraction": 0.0,
+            "temperature_2m_median": 6.570833333333334,
+            "precipitation_median": 4.47,
+            "snowfall_median": 0.0,
+            "snow_depth_median": 0.0
+          }
+        },
+        {
+          "date": "2026-12-16",
+          "gfs": {
+            "temperature_2m": 2.8708333333333336,
+            "precipitation": 8.4,
+            "snowfall": 0.0,
+            "snow_depth": 0.0,
+            "temperature_850hPa": -0.4708333333333333,
+            "temperature_500hPa": -24.216666666666665,
+            "geopotential_height_500hPa": 5491.625,
+            "surface_temperature": -0.4,
+            "soil_temperature_0_to_10cm": 2.1,
+            "freezing_level_height": 1010.0,
+            "wind_gusts_10m": 65.5,
+            "visibility": 3180.0,
+            "pressure_msl": 1012.7333333333333
+          },
+          "gefs": {
+            "valid_snow_members": 31,
+            "expected_snow_members": 31,
+            "snow_ge_1cm_member_fraction": 0.0,
+            "temperature_2m_median": 3.154166666666667,
+            "precipitation_median": 3.7800000000000002,
+            "snowfall_median": 0.0,
+            "snow_depth_median": 0.0
+          }
+        },
+        {
+          "date": "2026-12-17",
+          "gfs": {
+            "temperature_2m": 2.7583333333333333,
+            "precipitation": 16.8,
+            "snowfall": 0.0,
+            "snow_depth": 0.0,
+            "temperature_850hPa": -0.7666666666666666,
+            "temperature_500hPa": -24.525,
+            "geopotential_height_500hPa": 5386.333333333333,
+            "surface_temperature": -0.8,
+            "soil_temperature_0_to_10cm": 1.3,
+            "freezing_level_height": 1020.0,
+            "wind_gusts_10m": 79.6,
+            "visibility": 420.0,
+            "pressure_msl": 1000.7958333333333
+          },
+          "gefs": {
+            "valid_snow_members": 31,
+            "expected_snow_members": 31,
+            "snow_ge_1cm_member_fraction": 0.0,
+            "temperature_2m_median": 1.6791666666666667,
+            "precipitation_median": 11.91,
+            "snowfall_median": 0.0,
+            "snow_depth_median": 0.0
+          }
+        },
+        {
+          "date": "2026-12-18",
+          "gfs": {
+            "temperature_2m": 0.75,
+            "precipitation": 7.2,
+            "snowfall": 0.0,
+            "snow_depth": 0.0,
+            "temperature_850hPa": -0.7916666666666666,
+            "temperature_500hPa": -22.025,
+            "geopotential_height_500hPa": 5315.375,
+            "surface_temperature": -1.7,
+            "soil_temperature_0_to_10cm": 1.0,
+            "freezing_level_height": 830.0,
+            "wind_gusts_10m": 75.6,
+            "visibility": 1940.0,
+            "pressure_msl": 989.6083333333333
+          },
+          "gefs": {
+            "valid_snow_members": 31,
+            "expected_snow_members": 31,
+            "snow_ge_1cm_member_fraction": 0.0,
+            "temperature_2m_median": 2.7125,
+            "precipitation_median": 9.84,
+            "snowfall_median": 0.0,
+            "snow_depth_median": 0.0
+          }
+        },
+        {
+          "date": "2026-12-19",
+          "gfs": {
+            "temperature_2m": 1.2541666666666667,
+            "precipitation": 18.9,
+            "snowfall": 0.07,
+            "snow_depth": 0.0,
+            "temperature_850hPa": 0.15416666666666665,
+            "temperature_500hPa": -24.866666666666667,
+            "geopotential_height_500hPa": 5182.5,
+            "surface_temperature": -2.1,
+            "soil_temperature_0_to_10cm": 0.7,
+            "freezing_level_height": 940.0,
+            "wind_gusts_10m": 83.2,
+            "visibility": 1220.0,
+            "pressure_msl": 976.5458333333333
+          },
+          "gefs": {
+            "valid_snow_members": 31,
+            "expected_snow_members": 31,
+            "snow_ge_1cm_member_fraction": 0.06451612903225806,
+            "temperature_2m_median": 1.5583333333333333,
+            "precipitation_median": 7.800000000000001,
+            "snowfall_median": 0.0,
+            "snow_depth_median": 0.0
+          }
+        },
+        {
+          "date": "2026-12-20",
+          "gfs": {
+            "temperature_2m": 0.16666666666666669,
+            "precipitation": 0.0,
+            "snowfall": 0.0,
+            "snow_depth": 0.0,
+            "temperature_850hPa": -4.1,
+            "temperature_500hPa": -26.870833333333334,
+            "geopotential_height_500hPa": 5377.625,
+            "surface_temperature": -2.4,
+            "soil_temperature_0_to_10cm": -0.1,
+            "freezing_level_height": 770.0,
+            "wind_gusts_10m": 76.7,
+            "visibility": 18840.0,
+            "pressure_msl": 1008.2666666666667
+          },
+          "gefs": {
+            "valid_snow_members": 31,
+            "expected_snow_members": 31,
+            "snow_ge_1cm_member_fraction": 0.0,
+            "temperature_2m_median": 0.15000000000000002,
+            "precipitation_median": 2.88,
+            "snowfall_median": 0.09,
+            "snow_depth_median": 0.0
+          }
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://api.open-meteo.com/v1/forecast?latitude=51.884&longitude=-3.436&timezone=GMT&forecast_days=9&wind_speed_unit=kmh&elevation=886&models=gfs_seamless&hourly=temperature_2m%2Cprecipitation%2Csnowfall%2Csnow_depth%2Ctemperature_850hPa%2Ctemperature_500hPa%2Cgeopotential_height_500hPa%2Csurface_temperature%2Csoil_temperature_0_to_10cm%2Cfreezing_level_height%2Cwind_gusts_10m%2Cvisibility%2Cpressure_msl",
+          "retrieved_utc": "2026-12-13T17:31:03.029038+00:00",
+          "sha256": "9eab9aeb4ad6d55d3e981731a91f0ff8bf30d2384b65332f86e4343c84d2b0cb",
+          "bytes": 20885
+        },
+        {
+          "url": "https://ensemble-api.open-meteo.com/v1/ensemble?latitude=51.884&longitude=-3.436&timezone=GMT&forecast_days=9&wind_speed_unit=kmh&elevation=886&models=gfs025&hourly=temperature_2m%2Cprecipitation%2Csnowfall%2Csnow_depth",
+          "retrieved_utc": "2026-12-13T17:31:06.699132+00:00",
+          "sha256": "abbbb3720f28c6e42a7aa392804c2154f5dbed6db175b1947efa075f2bedd778",
+          "bytes": 139197
+        }
+      ]
+    },
+    {
+      "name": "London",
+      "requested_lat": 51.507,
+      "requested_lon": -0.128,
+      "returned_elevation_m": 16.0,
+      "ensemble_elevation_m": 16.0,
+      "days": [
+        {
+          "date": "2026-12-14",
+          "gfs": {
+            "temperature_2m": 10.166666666666666,
+            "precipitation": 0.0,
+            "snowfall": 0.0,
+            "snow_depth": 0.0,
+            "temperature_850hPa": 7.566666666666666,
+            "temperature_500hPa": -14.508333333333333,
+            "geopotential_height_500hPa": 5713.791666666667,
+            "surface_temperature": 7.2,
+            "soil_temperature_0_to_10cm": 7.3,
+            "freezing_level_height": 1930.0,
+            "wind_gusts_10m": 50.0,
+            "visibility": 24140.0,
+            "pressure_msl": 1020.7541666666666
+          },
+          "gefs": {
+            "valid_snow_members": 31,
+            "expected_snow_members": 31,
+            "snow_ge_1cm_member_fraction": 0.0,
+            "temperature_2m_median": 9.666666666666666,
+            "precipitation_median": 0.0,
+            "snowfall_median": 0.0,
+            "snow_depth_median": 0.0
+          }
+        },
+        {
+          "date": "2026-12-15",
+          "gfs": {
+            "temperature_2m": 11.704166666666667,
+            "precipitation": 0.1,
+            "snowfall": 0.0,
+            "snow_depth": 0.0,
+            "temperature_850hPa": 5.708333333333333,
+            "temperature_500hPa": -14.95,
+            "geopotential_height_500hPa": 5711.208333333333,
+            "surface_temperature": 9.5,
+            "soil_temperature_0_to_10cm": 9.6,
+            "freezing_level_height": 2730.0,
+            "wind_gusts_10m": 45.0,
+            "visibility": 22220.0,
+            "pressure_msl": 1021.9083333333333
+          },
+          "gefs": {
+            "valid_snow_members": 31,
+            "expected_snow_members": 31,
+            "snow_ge_1cm_member_fraction": 0.0,
+            "temperature_2m_median": 11.395833333333334,
+            "precipitation_median": 0.18,
+            "snowfall_median": 0.0,
+            "snow_depth_median": 0.0
+          }
+        },
+        {
+          "date": "2026-12-16",
+          "gfs": {
+            "temperature_2m": 10.420833333333333,
+            "precipitation": 1.0,
+            "snowfall": 0.0,
+            "snow_depth": 0.0,
+            "temperature_850hPa": 1.1458333333333333,
+            "temperature_500hPa": -21.575,
+            "geopotential_height_500hPa": 5557.25,
+            "surface_temperature": 7.9,
+            "soil_temperature_0_to_10cm": 8.7,
+            "freezing_level_height": 1310.0,
+            "wind_gusts_10m": 52.9,
+            "visibility": 19920.0,
+            "pressure_msl": 1015.3958333333334
+          },
+          "gefs": {
+            "valid_snow_members": 31,
+            "expected_snow_members": 31,
+            "snow_ge_1cm_member_fraction": 0.0,
+            "temperature_2m_median": 10.454166666666667,
+            "precipitation_median": 3.21,
+            "snowfall_median": 0.0,
+            "snow_depth_median": 0.0
+          }
+        },
+        {
+          "date": "2026-12-17",
+          "gfs": {
+            "temperature_2m": 9.275,
+            "precipitation": 7.1,
+            "snowfall": 0.0,
+            "snow_depth": 0.0,
+            "temperature_850hPa": -0.2,
+            "temperature_500hPa": -24.6,
+            "geopotential_height_500hPa": 5430.625,
+            "surface_temperature": 6.4,
+            "soil_temperature_0_to_10cm": 7.4,
+            "freezing_level_height": 1150.0,
+            "wind_gusts_10m": 74.9,
+            "visibility": 8080.0,
+            "pressure_msl": 1005.7333333333333
+          },
+          "gefs": {
+            "valid_snow_members": 31,
+            "expected_snow_members": 31,
+            "snow_ge_1cm_member_fraction": 0.0,
+            "temperature_2m_median": 8.241666666666667,
+            "precipitation_median": 3.3,
+            "snowfall_median": 0.0,
+            "snow_depth_median": 0.0
+          }
+        },
+        {
+          "date": "2026-12-18",
+          "gfs": {
+            "temperature_2m": 8.275,
+            "precipitation": 4.7,
+            "snowfall": 0.0,
+            "snow_depth": 0.0,
+            "temperature_850hPa": -0.19166666666666668,
+            "temperature_500hPa": -22.866666666666667,
+            "geopotential_height_500hPa": 5334.666666666667,
+            "surface_temperature": 6.6,
+            "soil_temperature_0_to_10cm": 7.3,
+            "freezing_level_height": 950.0,
+            "wind_gusts_10m": 77.8,
+            "visibility": 9160.0,
+            "pressure_msl": 992.7
+          },
+          "gefs": {
+            "valid_snow_members": 31,
+            "expected_snow_members": 31,
+            "snow_ge_1cm_member_fraction": 0.03225806451612903,
+            "temperature_2m_median": 9.179166666666667,
+            "precipitation_median": 8.1,
+            "snowfall_median": 0.0,
+            "snow_depth_median": 0.0
+          }
+        },
+        {
+          "date": "2026-12-19",
+          "gfs": {
+            "temperature_2m": 8.804166666666667,
+            "precipitation": 5.7,
+            "snowfall": 0.0,
+            "snow_depth": 0.0,
+            "temperature_850hPa": 0.6958333333333333,
+            "temperature_500hPa": -24.416666666666668,
+            "geopotential_height_500hPa": 5229.125,
+            "surface_temperature": 7.8,
+            "soil_temperature_0_to_10cm": 7.5,
+            "freezing_level_height": 1000.0,
+            "wind_gusts_10m": 72.4,
+            "visibility": 20880.0,
+            "pressure_msl": 979.8833333333333
+          },
+          "gefs": {
+            "valid_snow_members": 31,
+            "expected_snow_members": 31,
+            "snow_ge_1cm_member_fraction": 0.12903225806451613,
+            "temperature_2m_median": 8.383333333333333,
+            "precipitation_median": 5.1,
+            "snowfall_median": 0.15000000000000002,
+            "snow_depth_median": 0.0
+          }
+        },
+        {
+          "date": "2026-12-20",
+          "gfs": {
+            "temperature_2m": 6.408333333333333,
+            "precipitation": 0.30000000000000004,
+            "snowfall": 0.0,
+            "snow_depth": 0.0,
+            "temperature_850hPa": -3.4458333333333333,
+            "temperature_500hPa": -27.65,
+            "geopotential_height_500hPa": 5340.958333333333,
+            "surface_temperature": 5.1,
+            "soil_temperature_0_to_10cm": 6.1,
+            "freezing_level_height": 690.0,
+            "wind_gusts_10m": 58.3,
+            "visibility": 24140.0,
+            "pressure_msl": 1005.2
+          },
+          "gefs": {
+            "valid_snow_members": 31,
+            "expected_snow_members": 31,
+            "snow_ge_1cm_member_fraction": 0.03225806451612903,
+            "temperature_2m_median": 6.2875,
+            "precipitation_median": 0.6000000000000001,
+            "snowfall_median": 0.0,
+            "snow_depth_median": 0.0
+          }
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://api.open-meteo.com/v1/forecast?latitude=51.507&longitude=-0.128&timezone=GMT&forecast_days=9&wind_speed_unit=kmh&models=gfs_seamless&hourly=temperature_2m%2Cprecipitation%2Csnowfall%2Csnow_depth%2Ctemperature_850hPa%2Ctemperature_500hPa%2Cgeopotential_height_500hPa%2Csurface_temperature%2Csoil_temperature_0_to_10cm%2Cfreezing_level_height%2Cwind_gusts_10m%2Cvisibility%2Cpressure_msl",
+          "retrieved_utc": "2026-12-13T17:31:10.176846+00:00",
+          "sha256": "e3c2a7ec6865c8f46e1562e4ddaf96ee696112388313068c3c42c539f336e79b",
+          "bytes": 21121
+        },
+        {
+          "url": "https://ensemble-api.open-meteo.com/v1/ensemble?latitude=51.507&longitude=-0.128&timezone=GMT&forecast_days=9&wind_speed_unit=kmh&models=gfs025&hourly=temperature_2m%2Cprecipitation%2Csnowfall%2Csnow_depth",
+          "retrieved_utc": "2026-12-13T17:31:13.755468+00:00",
+          "sha256": "9fb3540e45bdb9cc7cd529f740e20f94f8f08fb50fcd1282e9020a35f9cad14f",
+          "bytes": 140265
+        }
+      ]
+    },
+    {
+      "name": "Edinburgh",
+      "requested_lat": 55.953,
+      "requested_lon": -3.188,
+      "returned_elevation_m": 69.0,
+      "ensemble_elevation_m": 69.0,
+      "days": [
+        {
+          "date": "2026-12-14",
+          "gfs": {
+            "temperature_2m": 11.158333333333333,
+            "precipitation": 0.7000000000000001,
+            "snowfall": 0.0,
+            "snow_depth": 0.0,
+            "temperature_850hPa": 5.733333333333333,
+            "temperature_500hPa": -14.825,
+            "geopotential_height_500hPa": 5617.958333333333,
+            "surface_temperature": 8.7,
+            "soil_temperature_0_to_10cm": 8.0,
+            "freezing_level_height": 2310.0,
+            "wind_gusts_10m": 54.7,
+            "visibility": 22500.0,
+            "pressure_msl": 1008.8916666666667
+          },
+          "gefs": {
+            "valid_snow_members": 31,
+            "expected_snow_members": 31,
+            "snow_ge_1cm_member_fraction": 0.0,
+            "temperature_2m_median": 10.095833333333333,
+            "precipitation_median": 2.2800000000000002,
+            "snowfall_median": 0.0,
+            "snow_depth_median": 0.0
+          }
+        },
+        {
+          "date": "2026-12-15",
+          "gfs": {
+            "temperature_2m": 8.341666666666667,
+            "precipitation": 12.8,
+            "snowfall": 0.0,
+            "snow_depth": 0.0,
+            "temperature_850hPa": 1.7583333333333333,
+            "temperature_500hPa": -18.120833333333334,
+            "geopotential_height_500hPa": 5553.833333333333,
+            "surface_temperature": 6.4,
+            "soil_temperature_0_to_10cm": 7.3,
+            "freezing_level_height": 1490.0,
+            "wind_gusts_10m": 47.9,
+            "visibility": 2900.0,
+            "pressure_msl": 1011.3958333333334
+          },
+          "gefs": {
+            "valid_snow_members": 31,
+            "expected_snow_members": 31,
+            "snow_ge_1cm_member_fraction": 0.0,
+            "temperature_2m_median": 7.8125,
+            "precipitation_median": 2.88,
+            "snowfall_median": 0.0,
+            "snow_depth_median": 0.0
+          }
+        },
+        {
+          "date": "2026-12-16",
+          "gfs": {
+            "temperature_2m": 6.7875,
+            "precipitation": 3.9,
+            "snowfall": 0.0,
+            "snow_depth": 0.0,
+            "temperature_850hPa": -2.3541666666666665,
+            "temperature_500hPa": -26.55,
+            "geopotential_height_500hPa": 5372.083333333333,
+            "surface_temperature": 4.5,
+            "soil_temperature_0_to_10cm": 5.3,
+            "freezing_level_height": 790.0,
+            "wind_gusts_10m": 47.9,
+            "visibility": 3660.0,
+            "pressure_msl": 1005.2291666666666
+          },
+          "gefs": {
+            "valid_snow_members": 31,
+            "expected_snow_members": 31,
+            "snow_ge_1cm_member_fraction": 0.0,
+            "temperature_2m_median": 5.133333333333334,
+            "precipitation_median": 1.4100000000000001,
+            "snowfall_median": 0.0,
+            "snow_depth_median": 0.0
+          }
+        },
+        {
+          "date": "2026-12-17",
+          "gfs": {
+            "temperature_2m": 6.666666666666667,
+            "precipitation": 1.1,
+            "snowfall": 0.0,
+            "snow_depth": 0.0,
+            "temperature_850hPa": -1.6458333333333333,
+            "temperature_500hPa": -26.270833333333332,
+            "geopotential_height_500hPa": 5276.5,
+            "surface_temperature": 4.0,
+            "soil_temperature_0_to_10cm": 5.0,
+            "freezing_level_height": 770.0,
+            "wind_gusts_10m": 69.8,
+            "visibility": 14300.0,
+            "pressure_msl": 991.5666666666666
+          },
+          "gefs": {
+            "valid_snow_members": 31,
+            "expected_snow_members": 31,
+            "snow_ge_1cm_member_fraction": 0.0,
+            "temperature_2m_median": 4.0625,
+            "precipitation_median": 2.37,
+            "snowfall_median": 0.0,
+            "snow_depth_median": 0.0
+          }
+        },
+        {
+          "date": "2026-12-18",
+          "gfs": {
+            "temperature_2m": 6.55,
+            "precipitation": 2.3,
+            "snowfall": 0.0,
+            "snow_depth": 0.0,
+            "temperature_850hPa": -0.05833333333333334,
+            "temperature_500hPa": -25.416666666666668,
+            "geopotential_height_500hPa": 5195.875,
+            "surface_temperature": 4.7,
+            "soil_temperature_0_to_10cm": 5.5,
+            "freezing_level_height": 840.0,
+            "wind_gusts_10m": 43.2,
+            "visibility": 11500.0,
+            "pressure_msl": 977.8
+          },
+          "gefs": {
+            "valid_snow_members": 31,
+            "expected_snow_members": 31,
+            "snow_ge_1cm_member_fraction": 0.0,
+            "temperature_2m_median": 5.316666666666666,
+            "precipitation_median": 4.5,
+            "snowfall_median": 0.0,
+            "snow_depth_median": 0.0
+          }
+        },
+        {
+          "date": "2026-12-19",
+          "gfs": {
+            "temperature_2m": 5.216666666666667,
+            "precipitation": 9.0,
+            "snowfall": 0.0,
+            "snow_depth": 0.0,
+            "temperature_850hPa": -1.1791666666666667,
+            "temperature_500hPa": -24.779166666666665,
+            "geopotential_height_500hPa": 5118.333333333333,
+            "surface_temperature": 3.8,
+            "soil_temperature_0_to_10cm": 5.0,
+            "freezing_level_height": 660.0,
+            "wind_gusts_10m": 62.6,
+            "visibility": 4220.0,
+            "pressure_msl": 969.6083333333333
+          },
+          "gefs": {
+            "valid_snow_members": 31,
+            "expected_snow_members": 31,
+            "snow_ge_1cm_member_fraction": 0.0,
+            "temperature_2m_median": 4.570833333333333,
+            "precipitation_median": 6.51,
+            "snowfall_median": 0.0,
+            "snow_depth_median": 0.0
+          }
+        },
+        {
+          "date": "2026-12-20",
+          "gfs": {
+            "temperature_2m": 4.3125,
+            "precipitation": 0.0,
+            "snowfall": 0.0,
+            "snow_depth": 0.0,
+            "temperature_850hPa": -4.8,
+            "temperature_500hPa": -29.120833333333334,
+            "geopotential_height_500hPa": 5272.958333333333,
+            "surface_temperature": 2.2,
+            "soil_temperature_0_to_10cm": 3.3,
+            "freezing_level_height": 570.0,
+            "wind_gusts_10m": 63.7,
+            "visibility": 24140.0,
+            "pressure_msl": 999.7291666666666
+          },
+          "gefs": {
+            "valid_snow_members": 31,
+            "expected_snow_members": 31,
+            "snow_ge_1cm_member_fraction": 0.0,
+            "temperature_2m_median": 3.095833333333333,
+            "precipitation_median": 0.30000000000000004,
+            "snowfall_median": 0.0,
+            "snow_depth_median": 0.0
+          }
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://api.open-meteo.com/v1/forecast?latitude=55.953&longitude=-3.188&timezone=GMT&forecast_days=9&wind_speed_unit=kmh&models=gfs_seamless&hourly=temperature_2m%2Cprecipitation%2Csnowfall%2Csnow_depth%2Ctemperature_850hPa%2Ctemperature_500hPa%2Cgeopotential_height_500hPa%2Csurface_temperature%2Csoil_temperature_0_to_10cm%2Cfreezing_level_height%2Cwind_gusts_10m%2Cvisibility%2Cpressure_msl",
+          "retrieved_utc": "2026-12-13T17:31:10.172980+00:00",
+          "sha256": "6770e7e9af7f174631c1c3edb6267aab28119932dcdeb89b3200f8b5556dc7c4",
+          "bytes": 20861
+        },
+        {
+          "url": "https://ensemble-api.open-meteo.com/v1/ensemble?latitude=55.953&longitude=-3.188&timezone=GMT&forecast_days=9&wind_speed_unit=kmh&models=gfs025&hourly=temperature_2m%2Cprecipitation%2Csnowfall%2Csnow_depth",
+          "retrieved_utc": "2026-12-13T17:31:13.776456+00:00",
+          "sha256": "bc09f182073a9e227b6ba54ff95c56235558126ca2c633b6eeeddce808477b63",
+          "bytes": 138641
+        }
+      ]
+    },
+    {
+      "name": "Belfast",
+      "requested_lat": 54.597,
+      "requested_lon": -5.93,
+      "returned_elevation_m": 11.0,
+      "ensemble_elevation_m": 11.0,
+      "days": [
+        {
+          "date": "2026-12-14",
+          "gfs": {
+            "temperature_2m": 11.016666666666666,
+            "precipitation": 2.0,
+            "snowfall": 0.0,
+            "snow_depth": 0.0,
+            "temperature_850hPa": 6.583333333333333,
+            "temperature_500hPa": -15.395833333333334,
+            "geopotential_height_500hPa": 5635.25,
+            "surface_temperature": 7.7,
+            "soil_temperature_0_to_10cm": 8.2,
+            "freezing_level_height": 2230.0,
+            "wind_gusts_10m": 61.9,
+            "visibility": 15800.0,
+            "pressure_msl": 1011.4208333333333
+          },
+          "gefs": {
+            "valid_snow_members": 31,
+            "expected_snow_members": 31,
+            "snow_ge_1cm_member_fraction": 0.0,
+            "temperature_2m_median": 11.108333333333333,
+            "precipitation_median": 0.99,
+            "snowfall_median": 0.0,
+            "snow_depth_median": 0.0
+          }
+        },
+        {
+          "date": "2026-12-15",
+          "gfs": {
+            "temperature_2m": 8.783333333333333,
+            "precipitation": 8.5,
+            "snowfall": 0.0,
+            "snow_depth": 0.0,
+            "temperature_850hPa": 2.3041666666666667,
+            "temperature_500hPa": -18.229166666666668,
+            "geopotential_height_500hPa": 5562.875,
+            "surface_temperature": 6.8,
+            "soil_temperature_0_to_10cm": 8.1,
+            "freezing_level_height": 1060.0,
+            "wind_gusts_10m": 42.1,
+            "visibility": 7280.0,
+            "pressure_msl": 1012.3625
+          },
+          "gefs": {
+            "valid_snow_members": 31,
+            "expected_snow_members": 31,
+            "snow_ge_1cm_member_fraction": 0.03225806451612903,
+            "temperature_2m_median": 9.025,
+            "precipitation_median": 3.21,
+            "snowfall_median": 0.0,
+            "snow_depth_median": 0.0
+          }
+        },
+        {
+          "date": "2026-12-16",
+          "gfs": {
+            "temperature_2m": 5.833333333333333,
+            "precipitation": 1.6,
+            "snowfall": 0.0,
+            "snow_depth": 0.0,
+            "temperature_850hPa": -2.6416666666666666,
+            "temperature_500hPa": -27.7,
+            "geopotential_height_500hPa": 5372.5,
+            "surface_temperature": 2.4,
+            "soil_temperature_0_to_10cm": 5.1,
+            "freezing_level_height": 900.0,
+            "wind_gusts_10m": 52.2,
+            "visibility": 13420.0,
+            "pressure_msl": 1007.0958333333333
+          },
+          "gefs": {
+            "valid_snow_members": 31,
+            "expected_snow_members": 31,
+            "snow_ge_1cm_member_fraction": 0.0,
+            "temperature_2m_median": 5.654166666666667,
+            "precipitation_median": 0.6900000000000001,
+            "snowfall_median": 0.0,
+            "snow_depth_median": 0.0
+          }
+        },
+        {
+          "date": "2026-12-17",
+          "gfs": {
+            "temperature_2m": 6.6125,
+            "precipitation": 7.4,
+            "snowfall": 0.0,
+            "snow_depth": 0.0,
+            "temperature_850hPa": -0.9625,
+            "temperature_500hPa": -25.8625,
+            "geopotential_height_500hPa": 5282.708333333333,
+            "surface_temperature": 3.0,
+            "soil_temperature_0_to_10cm": 5.1,
+            "freezing_level_height": 890.0,
+            "wind_gusts_10m": 70.6,
+            "visibility": 4600.0,
+            "pressure_msl": 990.5666666666666
+          },
+          "gefs": {
+            "valid_snow_members": 31,
+            "expected_snow_members": 31,
+            "snow_ge_1cm_member_fraction": 0.0,
+            "temperature_2m_median": 5.775,
+            "precipitation_median": 6.42,
+            "snowfall_median": 0.0,
+            "snow_depth_median": 0.0
+          }
+        },
+        {
+          "date": "2026-12-18",
+          "gfs": {
+            "temperature_2m": 5.870833333333334,
+            "precipitation": 9.1,
+            "snowfall": 0.0,
+            "snow_depth": 0.0,
+            "temperature_850hPa": -0.049999999999999996,
+            "temperature_500hPa": -22.491666666666667,
+            "geopotential_height_500hPa": 5240.666666666667,
+            "surface_temperature": 3.8,
+            "soil_temperature_0_to_10cm": 5.5,
+            "freezing_level_height": 990.0,
+            "wind_gusts_10m": 56.2,
+            "visibility": 5360.0,
+            "pressure_msl": 980.4041666666667
+          },
+          "gefs": {
+            "valid_snow_members": 31,
+            "expected_snow_members": 31,
+            "snow_ge_1cm_member_fraction": 0.03225806451612903,
+            "temperature_2m_median": 6.516666666666667,
+            "precipitation_median": 6.12,
+            "snowfall_median": 0.0,
+            "snow_depth_median": 0.0
+          }
+        },
+        {
+          "date": "2026-12-19",
+          "gfs": {
+            "temperature_2m": 6.316666666666666,
+            "precipitation": 3.9,
+            "snowfall": 0.0,
+            "snow_depth": 0.0,
+            "temperature_850hPa": -0.9625,
+            "temperature_500hPa": -25.474999999999998,
+            "geopotential_height_500hPa": 5132.041666666667,
+            "surface_temperature": 3.5,
+            "soil_temperature_0_to_10cm": 5.6,
+            "freezing_level_height": 690.0,
+            "wind_gusts_10m": 77.8,
+            "visibility": 6580.0,
+            "pressure_msl": 972.5833333333334
+          },
+          "gefs": {
+            "valid_snow_members": 31,
+            "expected_snow_members": 31,
+            "snow_ge_1cm_member_fraction": 0.0,
+            "temperature_2m_median": 5.8375,
+            "precipitation_median": 4.98,
+            "snowfall_median": 0.06,
+            "snow_depth_median": 0.0
+          }
+        },
+        {
+          "date": "2026-12-20",
+          "gfs": {
+            "temperature_2m": 5.004166666666666,
+            "precipitation": 1.2,
+            "snowfall": 0.0,
+            "snow_depth": 0.0,
+            "temperature_850hPa": -4.15,
+            "temperature_500hPa": -26.775,
+            "geopotential_height_500hPa": 5347.958333333333,
+            "surface_temperature": 2.6,
+            "soil_temperature_0_to_10cm": 4.5,
+            "freezing_level_height": 680.0,
+            "wind_gusts_10m": 68.8,
+            "visibility": 19040.0,
+            "pressure_msl": 1005.3125
+          },
+          "gefs": {
+            "valid_snow_members": 31,
+            "expected_snow_members": 31,
+            "snow_ge_1cm_member_fraction": 0.0,
+            "temperature_2m_median": 4.3875,
+            "precipitation_median": 1.08,
+            "snowfall_median": 0.0,
+            "snow_depth_median": 0.0
+          }
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://api.open-meteo.com/v1/forecast?latitude=54.597&longitude=-5.93&timezone=GMT&forecast_days=9&wind_speed_unit=kmh&models=gfs_seamless&hourly=temperature_2m%2Cprecipitation%2Csnowfall%2Csnow_depth%2Ctemperature_850hPa%2Ctemperature_500hPa%2Cgeopotential_height_500hPa%2Csurface_temperature%2Csoil_temperature_0_to_10cm%2Cfreezing_level_height%2Cwind_gusts_10m%2Cvisibility%2Cpressure_msl",
+          "retrieved_utc": "2026-12-13T17:31:10.488827+00:00",
+          "sha256": "24697551bcb22d2daab9a75b5b5762aa8676b5302aedc8eaa76027cd8708d296",
+          "bytes": 20889
+        },
+        {
+          "url": "https://ensemble-api.open-meteo.com/v1/ensemble?latitude=54.597&longitude=-5.93&timezone=GMT&forecast_days=9&wind_speed_unit=kmh&models=gfs025&hourly=temperature_2m%2Cprecipitation%2Csnowfall%2Csnow_depth",
+          "retrieved_utc": "2026-12-13T17:31:13.719117+00:00",
+          "sha256": "378bcab28e89b8cdb619bd5384f7c98ef1fbb897c791bbafee8f89796078ac79",
+          "bytes": 138985
+        }
+      ]
+    }
+  ]
+}

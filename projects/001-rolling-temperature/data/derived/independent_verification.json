@@ -1,17 +1,17 @@
 {
   "verification_status": "pass",
   "failures": [],
-  "source_path": "data/raw/metoffice-wales-tmean-retrieved-2026-09-05T114317Z.txt",
-  "source_sha256": "1d31f8913bdf127550f42e5f8e97cd39270f4bc9c2f6251528d91068340543f0",
-  "source_last_updated": "01-Sep-2026 11:56",
+  "source_path": "data/raw/metoffice-wales-tmean-retrieved-2026-12-13T172851Z.txt",
+  "source_sha256": "2d134ad7be1ee4bab8230998e9bbfdfe1a5cbc8260fc312ee26401fb5a583a8b",
+  "source_last_updated": "01-Dec-2026 12:20",
   "first_published_month": "1884-01",
-  "last_published_month": "2026-08",
+  "last_published_month": "2026-11",
   "july_2026_value_c": 17.8,
   "july_2026_value_kind": "published",
   "august_to_july_period_mean_c": 10.60986301369863,
   "rank_among_august_to_july_periods": 1,
-  "rolling_12_month_period_mean_c": 10.652328767123288,
-  "rank_among_rolling_12_month_windows": 3,
+  "rolling_12_month_period_mean_c": 10.661369863013698,
+  "rank_among_rolling_12_month_windows": 5,
   "previous_august_to_july_record": {
     "period": "2006-08 to 2007-07",
     "mean_temperature_c": 10.315068493150685

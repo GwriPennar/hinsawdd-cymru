@@ -4,7 +4,7 @@
 
 **Adroddiad canlyniadau / Results report**
 
-This README is the live monthly monitor for Project 001. Each refresh uses the latest published Met Office Wales monthly mean-temperature series and reports the **most recent complete monthly-start 12-month window** — currently **September 2025 to August 2026**.
+This README is the live monthly monitor for Project 001. Each refresh uses the latest published Met Office Wales monthly mean-temperature series and reports the **most recent complete monthly-start 12-month window** (see headline results below).
 
 The original August-to-July 2025–26 research report is archived at [`archive/august-to-july-2025-26/`](archive/august-to-july-2025-26/ARCHIVE.md).
 
@@ -12,7 +12,7 @@ The original August-to-July 2025–26 research report is archived at [`archive/a
 
 The monitor tracks Wales mean air temperature over every complete rolling 12-month window aligned to calendar month-ends. When the Met Office publishes a new monthly value, the headline window advances by one month.
 
-**Latest complete window (published inputs):** **September 2025 to August 2026** — **10.65°C**, **3rd warmest** of **1,701** complete monthly-start windows in the record.
+**Latest complete window:** see the automatically refreshed headline and historical ranking below.
 
 The previous archived August-to-July report found that **August 2025 to July 2026** was the warmest equivalent August-to-July period (**10.61°C**, **1st of 142**). That narrower seasonal comparison remains available in the archive; this live monitor uses the broader monthly rolling definition.
 
@@ -33,20 +33,20 @@ Each month, when Met Office Wales monthly data are updated, the project:
 
 **Status:** Published-input calculation
 **Monitor cadence:** Monthly refresh on published Met Office Wales monthly data
-**Latest complete window:** **Sep 2025 to Aug 2026**
+**Latest complete window:** **Dec 2025 to Nov 2026**
 
 | Measure | Result |
 |---|---:|
-| Published source coverage | **January 1884 to August 2026** |
-| Latest 12-month mean | **10.65°C** |
-| Rank among all monthly-start 12-month windows | **3 of 1701** |
-| Previous record window | **10.70°C**, May 2006 to Apr 2007 |
-| Margin over previous record | **-0.04°C** |
-| Difference from derived 1991–2020 reference | **+1.23°C** |
-| Difference from derived 1961–1990 reference | **+2.04°C** |
-| Current trailing 10-window average | **10.46°C** |
+| Published source coverage | **January 1884 to November 2026** |
+| Latest 12-month mean | **10.66°C** |
+| Rank among all monthly-start 12-month windows | **5 of 1704** |
+| Previous record window | **10.83°C**, Nov 2025 to Oct 2026 |
+| Margin over previous record | **-0.17°C** |
+| Difference from derived 1991–2020 reference | **+1.24°C** |
+| Difference from derived 1961–1990 reference | **+2.05°C** |
+| Current trailing 10-window average | **10.59°C** |
 
-The headline window ends on the **last published calendar month** in the retained Met Office source (August 2026). Each refresh advances the window by one month when a new monthly value is published.
+The headline window ends on the **last published calendar month** in the retained Met Office source (November 2026). Each refresh advances the window by one month when a new monthly value is published.
 
 ### Archived August-to-July report
 
@@ -56,16 +56,16 @@ The original August-to-July 2025–26 research question is preserved in [`archiv
 
 | Rank | 12-month window | Mean temperature | Status |
 |---:|---|---:|---|
-| 1 | May 2006 to Apr 2007 | **10.70°C** | published inputs |
-| 2 | Jun 2006 to May 2007 | **10.69°C** | published inputs |
-| 3 | Sep 2025 to Aug 2026 | **10.65°C** | published inputs |
-| 4 | Jul 2006 to Jun 2007 | **10.65°C** | published inputs |
-| 5 | Aug 2025 to Jul 2026 | **10.61°C** | published inputs |
-| 6 | Jun 2023 to May 2024 | **10.59°C** | published inputs |
-| 7 | May 2023 to Apr 2024 | **10.52°C** | published inputs |
-| 8 | Jul 2025 to Jun 2026 | **10.51°C** | published inputs |
-| 9 | Dec 2021 to Nov 2022 | **10.50°C** | published inputs |
-| 10 | Apr 2025 to Mar 2026 | **10.50°C** | published inputs |
+| 1 | Nov 2025 to Oct 2026 | **10.83°C** | published inputs |
+| 2 | Oct 2025 to Sep 2026 | **10.81°C** | published inputs |
+| 3 | May 2006 to Apr 2007 | **10.70°C** | published inputs |
+| 4 | Jun 2006 to May 2007 | **10.69°C** | published inputs |
+| 5 | Dec 2025 to Nov 2026 | **10.66°C** | published inputs |
+| 6 | Sep 2025 to Aug 2026 | **10.65°C** | published inputs |
+| 7 | Jul 2006 to Jun 2007 | **10.65°C** | published inputs |
+| 8 | Aug 2025 to Jul 2026 | **10.61°C** | published inputs |
+| 9 | Jun 2023 to May 2024 | **10.59°C** | published inputs |
+| 10 | May 2023 to Apr 2024 | **10.52°C** | published inputs |
 <!-- END GENERATED RESULT -->
 
 <!-- BEGIN REFRESH HISTORY -->
@@ -75,6 +75,7 @@ Each monthly refresh is frozen under [`runs/`](runs/index.json). The table below
 
 | Run | Headline window | Mean | Rank | Note |
 |---|---|---:|---:|---|
+| [2026-11](runs/2026-11/RUN.md) | Dec 2025 to Nov 2026 | **10.66°C** | 5 of 1704 | [manifest](runs/2026-11/manifest.json) |
 | [2026-08](runs/2026-08/RUN.md) | Sep 2025 to Aug 2026 | **10.65°C** | 3 of 1701 | [manifest](runs/2026-08/manifest.json) |
 <!-- END REFRESH HISTORY -->
 
@@ -82,7 +83,7 @@ Each monthly refresh is frozen under [`runs/`](runs/index.json). The table below
 ## Monthly monitor charts
 
 <!-- BEGIN CHART PREVIEW NOTE -->
-These are **rolling 12-month windows** (monthly-start), not the archived August-to-July seasonal series. The headline window ends on the **last published calendar month** (August 2026).
+These are **rolling 12-month windows** (monthly-start), not the archived August-to-July seasonal series. The headline window ends on the **last published calendar month** (November 2026).
 <!-- END CHART PREVIEW NOTE -->
 
 <a href="figures/wales_rolling_12_month_temperature_history.png"><img src="figures/wales_rolling_12_month_temperature_history.png" alt="Wales rolling 12-month mean temperature history" width="100%"></a>
@@ -117,15 +118,15 @@ The orange **trailing 10-window average** smooths groups of ten consecutive wind
 
 The chart also marks:
 
-- the previous record rolling window (currently May 2006 to April 2007 at 10.70°C);
-- the latest complete window (currently September 2025 to August 2026);
+- the previous record rolling window;
+- the latest complete window;
 - the repository-derived 1991–2020 reference for the same month sequence.
 
 ## What the results show
 
-### 1. The latest rolling window is exceptionally warm
+### 1. The latest rolling window in historical context
 
-**September 2025 to August 2026** averages **10.65°C** on published Met Office monthly values. It ranks **3rd** among all **1,701** complete monthly-start 12-month windows. The record holder remains **May 2006 to April 2007** at **10.70°C**.
+The headline and top-ten table above provide the current mean, rank and previous record automatically.
 
 ### 2. The archived August-to-July result still stands
 
@@ -133,11 +134,11 @@ The frozen August-to-July report concluded that **August 2025 to July 2026** was
 
 ### 3. Recent warm windows cluster near the top
 
-Six of the ten warmest rolling windows end between 2021 and 2026. This is descriptive context, not a formal attribution analysis.
+The top-ten table identifies when the warmest windows occurred. This is descriptive context, not a formal attribution analysis.
 
 ### 4. Reference-period anomalies are one-window values
 
-The latest window is approximately **+1.23°C** above the repository-derived 1991–2020 reference for the same month sequence and **+2.04°C** above the 1961–1990 reference. These are anomalies for one 12-month period, not long-term warming rates.
+The headline results give anomalies against the repository-derived 1991–2020 and 1961–1990 references for the same month sequence. These are anomalies for one 12-month period, not long-term warming rates.
 
 ### 5. Dataset revisions remain possible
 
@@ -146,10 +147,7 @@ The Met Office may revise provisional or historical values when quality-control 
 
 The project uses the Met Office National Climate Information Centre's published monthly, seasonal and annual mean air-temperature series for Wales.
 
-The retained source file is an exact, unmodified HTTP response:
-
-- [`data/raw/metoffice-wales-tmean-retrieved-2026-09-01T230334Z.txt`](data/raw/metoffice-wales-tmean-retrieved-2026-09-01T230334Z.txt)
-- [`data/raw/metoffice-wales-tmean-retrieved-2026-09-01T230334Z.provenance.json`](data/raw/metoffice-wales-tmean-retrieved-2026-09-01T230334Z.provenance.json)
+The exact retained source and manifest are identified in the [machine-readable current summary](data/derived/summary.json) and preserved in [raw snapshots](data/raw/) and [monthly runs](runs/).
 
 The provenance manifest records the source URL, retrieval time, source update time, HTTP metadata, byte count and SHA-256 digest. The raw source and normalized derived data are kept separate.
 
@@ -198,7 +196,7 @@ Project 001 was revalidated end to end against an exact-byte Met Office download
 The validation included:
 
 - checking the SHA-256 source digest against the provenance manifest;
-- checking complete monthly continuity from January 1884 through August 2026;
+- checking complete monthly continuity from January 1884 through the latest published month;
 - preventing duplicate year-month observations;
 - using explicit column positions from the official table header;
 - reconstructing annual means from monthly values;

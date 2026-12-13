@@ -15,3 +15,5 @@ projects/006-wildfire-watch/published/local/swansea-gower/data/raw/
 projects/006-wildfire-watch/published/local/refresh/
 # Date-stamped SVG twins are huge duplicates of the stable stems — keep PNGs only
 projects/006-wildfire-watch/published/figures/*UTC*.svg
+
+*.egg-info/

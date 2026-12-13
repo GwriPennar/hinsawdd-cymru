@@ -1,6 +1,15 @@
 {
   "runs": [
     {
+      "run_id": "2026-11",
+      "refreshed_at": "2026-12-13T17:31:59Z",
+      "period_label": "Dec 2025 to Nov 2026",
+      "mean_temperature_c": 10.6613698630137,
+      "rank_warmest": 5,
+      "window_count": 1704,
+      "path": "runs/2026-11"
+    },
+    {
       "run_id": "2026-08",
       "refreshed_at": "2099-01-01T00:00:00Z",
       "period_label": "Sep 2025 to Aug 2026",
@@ -10,5 +19,5 @@
       "path": "runs/2026-08"
     }
   ],
-  "latest_run_id": "2026-08"
+  "latest_run_id": "2026-11"
 }

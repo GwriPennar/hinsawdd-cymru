@@ -10,21 +10,28 @@ Hinsawdd Cymru is a public-facing research repository. Each numbered project ask
 
 | ID | Project | Status | Main result |
 |---|---|---|---|
-| [001](projects/001-rolling-temperature/) | Wales rolling 12-month temperature (monthly) | **Active** — monthly Met Office refresh | Latest window **Sep 2025–Aug 2026**: **10.65°C**, **3rd** warmest of 1,701 monthly-start windows. |
+| [001](projects/001-rolling-temperature/) | Wales rolling 12-month temperature (monthly) | **Active** — monthly Met Office refresh | See the live project for the latest mean, record rank and source. |
 | [002](projects/002-temperature-pathways/) | Wales temperature pathways | **Frozen** — Stage A baseline complete | Transparent statistical comparison baseline; not a physical climate forecast. |
 | [003](projects/003-wales-rainfall/) | Wales rainfall and dryness since 1836 | **Frozen** — published historical analysis | July 2026 was exceptionally dry; the complete August 2025–July 2026 period was slightly wetter than the 1991–2020 reference. |
 | [004](projects/004-wales-water-consumption/) | Wales water consumption and data-centre demand | **Frozen** — research baseline v0.1 | Transparent comparison of public water supply and modelled data-centre demand. |
 | [005](projects/005-wales-air-quality/) | Wales air quality | **Frozen** — Stage A observational baseline | Reference-grade PM2.5 baseline from Welsh AURN monitoring stations. |
-| [006](projects/006-wildfire-watch/) | Wales Wildfire Watch | **Seasonal hold** — published; autumn manual refresh only | Reproducible NASA FIRMS VIIRS thermal-anomaly mapping, official Wales boundary, historical GIF playback and external corroboration. |
+| [006](projects/006-wildfire-watch/) | Wales Wildfire Watch | **Seasonal hold** — winter; manual refresh only | Reproducible NASA FIRMS VIIRS thermal-anomaly mapping, official Wales boundary, historical GIF playback and external corroboration. |
 | [007](projects/007-wales-coastal-sst/) | Wales coastal sea-surface temperature | **Active** — Stage B; refresh on demand | NW Europe ODYSSEA snapshot maps + Wales-shelf daily series; HadISST monthly baseline; NOAA ONI as Pacific context only. |
+| [008](projects/008-el-nino-observatory/) | El Niño observatory: Wales and UK | **Experimental** — weekly refresh proposed | Seasonal analogues and short-range GFS/GEFS outlook; separate mountain snow watch. |
 
-**Autumn 2026 focus:** develop only **001** and **007** unless something breaks. Projects **002–005** are frozen; **006** is on seasonal hold.
+**Winter 2026–27 focus:** maintain **001**, develop **008**, and retain **007** for on-demand review. Projects **002–005** remain frozen; **006** stays on seasonal hold until the wildfire season. Nothing is deleted.
 
 ## Project 001 — Rolling 12-month temperature
 
-Monthly Met Office Wales refresh is the steady heartbeat of the repository. Latest complete window **Sep 2025–Aug 2026**: **10.65°C** (rank **3** of 1,701).
+Monthly Met Office Wales refresh is the steady heartbeat of the repository. See the project headline for the latest complete window and ranking.
 
 [Full Project 001 report](projects/001-rolling-temperature/) · monthly workflow on the 5th · frozen August-to-July research in `archive/`
+
+## Project 008 — El Niño Observational and Forecast Observatory
+
+[Latest report](projects/008-el-nino-observatory/published/OUTLOOK.md) · [Project methodology](projects/008-el-nino-observatory/METHODOLOGY.md) · [Experimental model and forecast data](projects/008-el-nino-observatory/published/latest.json)
+
+Wales and UK seasonal analogues, NOAA/Met Office comparison and GFS/GEFS point weather forecasts. Seasonal skill is unproven; mountain forecast guidance is separate.
 
 ## Project 007 — Wales coastal SST
 
@@ -40,7 +47,7 @@ Latest ODYSSEA day (**2026-08-26**): Wales shelf SST **17.47 °C**, anomaly **+0
 
 ## Project 006 — Wales Wildfire Watch (seasonal hold)
 
-Published NASA FIRMS VIIRS thermal-anomaly maps for Wales remain available. **Autumn 2026:** day-to-day operator watching is paused; refresh manually via GitHub Actions `workflow_dispatch` or `run_all.py` if needed.
+Published NASA FIRMS VIIRS thermal-anomaly maps for Wales remain available. **Winter 2026–27:** day-to-day operator watching is paused; refresh manually via GitHub Actions `workflow_dispatch` or `run_all.py` if needed.
 
 <a href="projects/006-wildfire-watch/published/figures/wales_wildfire_watch_dark.png"><img src="projects/006-wildfire-watch/published/figures/wales_wildfire_watch_dark.png" alt="Latest Wales Wildfire Watch scientific map" width="100%"></a>
 
