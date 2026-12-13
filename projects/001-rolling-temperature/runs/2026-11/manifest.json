@@ -1,0 +1,18 @@
+{
+  "run_id": "2026-11",
+  "refreshed_at": "2026-12-13T17:31:59Z",
+  "last_published_month": "2026-11",
+  "source_last_updated": "01-Dec-2026 12:20",
+  "source_snapshot_sha256": "2d134ad7be1ee4bab8230998e9bbfdfe1a5cbc8260fc312ee26401fb5a583a8b",
+  "headline": {
+    "period_label": "Dec 2025 to Nov 2026",
+    "mean_temperature_c": 10.6613698630137,
+    "rank_warmest": 5,
+    "window_count": 1704
+  },
+  "paths": {
+    "run_dir": "runs/2026-11",
+    "manifest": "runs/2026-11/manifest.json",
+    "run_note": "runs/2026-11/RUN.md"
+  }
+}

@@ -63,14 +63,14 @@ def test_dark_line_chart_previous_high_uses_prior_record_not_current() -> None:
 
 
 def test_rolling_dark_line_chart_previous_high_uses_prior_window() -> None:
-    run(AnalysisConfig(), update_project_readme=False)
+    summary = run(AnalysisConfig(), update_project_readme=False)
     outputs = run_monthly_monitor()
     dark_svg = outputs["dark_svg"].read_text(encoding="utf-8")
     assert LABEL_ROLLING_WINDOWS in dark_svg
 
     line_dark = outputs["line_dark_svg"].read_text(encoding="utf-8")
     assert "Previous high" in line_dark
-    assert "May 2006 to Apr 2007" in line_dark
+    assert summary["previous_rolling_12_month_record"]["period_label"] in line_dark
 
 
 def test_line_chart_variant_dimensions_match_style_guide() -> None:

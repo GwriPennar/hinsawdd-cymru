@@ -1711,3 +1711,6 @@ date,year,month,mean_temperature_c,days,status
 2026-06-01,2026,6,15.900000,30,published_monthly_series
 2026-07-01,2026,7,17.800000,31,published_monthly_series
 2026-08-01,2026,8,16.800000,31,published_monthly_series
+2026-09-01,2026,9,14.600000,30,published_monthly_series
+2026-10-01,2026,10,10.900000,31,published_monthly_series
+2026-11-01,2026,11,5.800000,30,published_monthly_series

@@ -1,0 +1,56 @@
+name: Project 008 weekly El Niño observatory
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "15 6 * * 1"
+  pull_request:
+    paths:
+      - "projects/008-el-nino-observatory/**"
+      - ".github/workflows/project-008-weekly.yml"
+
+permissions:
+  contents: read
+
+concurrency:
+  group: project-008-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: python -m pip install -e ".[dev]"
+      - run: pytest -q projects/008-el-nino-observatory/tests
+
+  refresh:
+    needs: validate
+    if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: python -m pip install -e ".[dev]"
+      - name: Retrieve and verify live inputs, render report
+        shell: bash
+        run: |
+          set -eu
+          project=projects/008-el-nino-observatory
+          run="$project/runs/$(date -u +%Y-%m-%dT%H%M%SZ)"
+          python "$project/observatory.py" --output "$run"
+          python "$project/figures.py" "$run"
+          cp "$run"/{OUTLOOK.md,latest.json,wales_forecast*.png,wales_forecast*.svg} "$project/published/"
+          git add "$run" "$project/published"
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Refresh Project 008 El Niño observatory"
+          git push origin HEAD:main

@@ -2,38 +2,54 @@
   "monitor_mode": "monthly_rolling_12_month",
   "analysis_status": "published-inputs",
   "source": "https://www.metoffice.gov.uk/pub/data/weather/uk/climate/datasets/Tmean/date/Wales.txt",
-  "source_path": "data/raw/metoffice-wales-tmean-retrieved-2026-09-05T114317Z.txt",
+  "source_path": "data/raw/metoffice-wales-tmean-retrieved-2026-12-13T172851Z.txt",
   "source_snapshot_kind": "exact_upstream_snapshot",
-  "source_snapshot_sha256": "1d31f8913bdf127550f42e5f8e97cd39270f4bc9c2f6251528d91068340543f0",
-  "source_last_updated": "01-Sep-2026 11:56",
-  "last_published_month": "2026-08",
-  "source_provenance_manifest": "data/raw/metoffice-wales-tmean-retrieved-2026-09-05T114317Z.provenance.json",
+  "source_snapshot_sha256": "2d134ad7be1ee4bab8230998e9bbfdfe1a5cbc8260fc312ee26401fb5a583a8b",
+  "source_last_updated": "01-Dec-2026 12:20",
+  "last_published_month": "2026-11",
+  "source_provenance_manifest": "data/raw/metoffice-wales-tmean-retrieved-2026-12-13T172851Z.provenance.json",
   "current_window": {
-    "start_month": "2025-09-01",
-    "end_month": "2026-08-01",
-    "period_label": "Sep 2025 to Aug 2026",
-    "mean_temperature_c": 10.652328767123288,
-    "rank_warmest": 3,
-    "window_count": 1701,
+    "start_month": "2025-12-01",
+    "end_month": "2026-11-01",
+    "period_label": "Dec 2025 to Nov 2026",
+    "mean_temperature_c": 10.6613698630137,
+    "rank_warmest": 5,
+    "window_count": 1704,
     "status": "published inputs"
   },
   "previous_rolling_12_month_record": {
-    "period_label": "May 2006 to Apr 2007",
-    "start_month": "2006-05-01",
-    "end_month": "2007-04-01",
-    "mean_temperature_c": 10.695890410958905
+    "period_label": "Nov 2025 to Oct 2026",
+    "start_month": "2025-11-01",
+    "end_month": "2026-10-01",
+    "mean_temperature_c": 10.833972602739728
   },
-  "margin_over_previous_rolling_record_c": -0.04356164383561634,
-  "anomaly_vs_1961_1990_c": 2.0447945205479456,
-  "anomaly_vs_1991_2020_c": 1.2339726027397244,
+  "margin_over_previous_rolling_record_c": -0.17260273972602747,
+  "anomaly_vs_1961_1990_c": 2.0538356164383575,
+  "anomaly_vs_1991_2020_c": 1.2430136986301399,
   "derived_reference_1961_1990_c": 8.607534246575343,
-  "derived_reference_1991_2020_c": 9.418356164383564,
+  "derived_reference_1991_2020_c": 9.41835616438356,
   "august_to_july_reference_1961_1990_c": 8.607534246575343,
-  "august_to_july_reference_1991_2020_c": 9.418356164383562,
-  "trailing_10_window_mean_c": 10.459780821917807,
+  "august_to_july_reference_1991_2020_c": 9.41835616438356,
+  "trailing_10_window_mean_c": 10.59301369863014,
   "top_rolling_12_month_windows": [
     {
       "rank": 1,
+      "period_label": "Nov 2025 to Oct 2026",
+      "start_month": "2025-11-01",
+      "end_month": "2026-10-01",
+      "mean_temperature_c": 10.833972602739728,
+      "status": "published inputs"
+    },
+    {
+      "rank": 2,
+      "period_label": "Oct 2025 to Sep 2026",
+      "start_month": "2025-10-01",
+      "end_month": "2026-09-01",
+      "mean_temperature_c": 10.808493150684933,
+      "status": "published inputs"
+    },
+    {
+      "rank": 3,
       "period_label": "May 2006 to Apr 2007",
       "start_month": "2006-05-01",
       "end_month": "2007-04-01",
@@ -41,7 +57,7 @@
       "status": "published inputs"
     },
     {
-      "rank": 2,
+      "rank": 4,
       "period_label": "Jun 2006 to May 2007",
       "start_month": "2006-06-01",
       "end_month": "2007-05-01",
@@ -49,7 +65,15 @@
       "status": "published inputs"
     },
     {
-      "rank": 3,
+      "rank": 5,
+      "period_label": "Dec 2025 to Nov 2026",
+      "start_month": "2025-12-01",
+      "end_month": "2026-11-01",
+      "mean_temperature_c": 10.6613698630137,
+      "status": "published inputs"
+    },
+    {
+      "rank": 6,
       "period_label": "Sep 2025 to Aug 2026",
       "start_month": "2025-09-01",
       "end_month": "2026-08-01",
@@ -57,7 +81,7 @@
       "status": "published inputs"
     },
     {
-      "rank": 4,
+      "rank": 7,
       "period_label": "Jul 2006 to Jun 2007",
       "start_month": "2006-07-01",
       "end_month": "2007-06-01",
@@ -65,7 +89,7 @@
       "status": "published inputs"
     },
     {
-      "rank": 5,
+      "rank": 8,
       "period_label": "Aug 2025 to Jul 2026",
       "start_month": "2025-08-01",
       "end_month": "2026-07-01",
@@ -73,7 +97,7 @@
       "status": "published inputs"
     },
     {
-      "rank": 6,
+      "rank": 9,
       "period_label": "Jun 2023 to May 2024",
       "start_month": "2023-06-01",
       "end_month": "2024-05-01",
@@ -81,35 +105,11 @@
       "status": "published inputs"
     },
     {
-      "rank": 7,
+      "rank": 10,
       "period_label": "May 2023 to Apr 2024",
       "start_month": "2023-05-01",
       "end_month": "2024-04-01",
       "mean_temperature_c": 10.521311475409837,
-      "status": "published inputs"
-    },
-    {
-      "rank": 8,
-      "period_label": "Jul 2025 to Jun 2026",
-      "start_month": "2025-07-01",
-      "end_month": "2026-06-01",
-      "mean_temperature_c": 10.507945205479452,
-      "status": "published inputs"
-    },
-    {
-      "rank": 9,
-      "period_label": "Dec 2021 to Nov 2022",
-      "start_month": "2021-12-01",
-      "end_month": "2022-11-01",
-      "mean_temperature_c": 10.503287671232878,
-      "status": "published inputs"
-    },
-    {
-      "rank": 10,
-      "period_label": "Apr 2025 to Mar 2026",
-      "start_month": "2025-04-01",
-      "end_month": "2026-03-01",
-      "mean_temperature_c": 10.499178082191781,
       "status": "published inputs"
     }
   ],
@@ -121,8 +121,8 @@
     "august_to_july_period_count": 142,
     "july_2026_value_used_c": 17.8
   },
-  "period_mean_central_c": 10.652328767123288,
-  "rank_among_all_monthly_start_12_month_windows": 3,
+  "period_mean_central_c": 10.6613698630137,
+  "rank_among_all_monthly_start_12_month_windows": 5,
   "august_to_july_period_count": 142,
   "rank_among_august_to_july_periods": 1,
   "previous_august_to_july_record": {

@@ -29,4 +29,5 @@ testpaths = [
   "projects/002-temperature-pathways/tests",
   "projects/003-wales-rainfall/tests",
   "projects/007-wales-coastal-sst/tests",
+  "projects/008-el-nino-observatory/tests",
 ]
